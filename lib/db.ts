@@ -13,7 +13,12 @@ export const sql =
   globalThis.__sql ??
   postgres(url ?? "postgres://missing-DATABASE_URL", {
     prepare: false, // required by Supabase's transaction pooler
-    max: 5,
+    // One query in flight per connection. Pipelining several queries on one connection
+    // through the transaction pooler mixed up result sets in production (0 online emails,
+    // NaN revenue on the overview), so it is switched off: correctness over speed.
+    max_pipeline: 1,
+    max: 8,
+    connect_timeout: 10,
     idle_timeout: 20,
     ssl: url && !/localhost|127\.0\.0\.1/.test(url) ? "require" : false,
   });
