@@ -2,7 +2,6 @@
 -- (contacts, identifiers, links, merges, review queue, interactions, consent, saved segments).
 -- Identical to what `npm run db:setup` produces from part 1. Run after seed-1-raw-sources.sql.
 begin;
-\restrict MFw33KRHKmetEFZXpDzt2wNeqjs81DtOQUxnyK4wGA06FD2BZ8wuWKNrk4tz1Qi
 
 
 SET statement_timeout = 0;

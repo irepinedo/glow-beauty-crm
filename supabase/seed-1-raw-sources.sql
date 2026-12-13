@@ -1,7 +1,6 @@
 -- Glow Beauty CRM · seed part 1 of 2: the three RAW SOURCES (exactly as in /data) + product catalogue
 -- Run after supabase/schema.sql, in the Supabase SQL Editor. Then run seed-2-golden-record.sql.
 begin;
-\restrict MFw33KRHKmetEFZXpDzt2wNeqjs81DtOQUxnyK4wGA06FD2BZ8wuWKNrk4tz1Qi
 
 
 SET statement_timeout = 0;
