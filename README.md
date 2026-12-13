@@ -1,6 +1,6 @@
 # Glow Beauty CRM
 
-**Live:** `https://YOUR-PROJECT.vercel.app` ← replace after deploying · **Data:** synthetic, every name, email and phone is invented
+**Live:** https://glow-beauty-crm.vercel.app · **Data:** synthetic, every name, email and phone is invented
 
 ## The business and the problem
 
