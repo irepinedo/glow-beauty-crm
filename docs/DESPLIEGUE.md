@@ -1,6 +1,18 @@
-# Cómo ponerlo en marcha (≈ 30 minutos)
+# Cómo ponerlo en marcha
 
-Todo es gratis y sin tarjeta. Necesitas Node.js 20+ y Git instalados.
+Todo es gratis y sin tarjeta.
+
+## Opción rápida · sin instalar nada (≈ 15 minutos, solo navegador)
+1. **Supabase** → New project (región París/Frankfurt) → menú **SQL Editor** → **New query**.
+   Abre en GitHub `supabase/schema.sql`, botón **Copy raw file**, pégalo, **Run**.
+   Repite con `supabase/seed-1-raw-sources.sql` y luego con `supabase/seed-2-golden-record.sql` (una query nueva cada vez, en ese orden).
+2. **Supabase** → botón **Connect** → **Transaction pooler** → copia la URI (puerto 6543) y cambia `[YOUR-PASSWORD]` por tu contraseña.
+3. **Vercel** → Add New → Project → importa `glow-beauty-crm` → Environment Variables: `DATABASE_URL` = la URI → **Deploy**.
+4. Edita el README desde la web de GitHub (icono del lápiz) para poner tu URL → **Commit changes**.
+
+Los dos `seed` dejan la base exactamente igual que `npm run db:setup`. Las instrucciones de abajo son la vía completa, que además te permite volver a ejecutar la resolución y los tests en tu ordenador.
+
+## Vía completa · con Node.js 20+ y Git instalados
 
 ## 1 · Supabase (la base de datos)
 1. Entra en supabase.com con tu cuenta de GitHub → **New project**. Región: *West EU (Paris)* o la más cercana. Guarda la contraseña de la base de datos.

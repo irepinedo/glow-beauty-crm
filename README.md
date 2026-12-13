@@ -93,6 +93,8 @@ npm run db:setup                 # schema → load → resolve → seed segments
 npm run dev
 ```
 
+No Node at hand? Run `supabase/schema.sql`, then `seed-1-raw-sources.sql`, then `seed-2-golden-record.sql` in the Supabase SQL Editor: same database, same numbers.
+
 Security: the database is reached only from server code through `DATABASE_URL`. Row Level Security is on for every table with no policies, so Supabase's public API (anon key) reads nothing. `.env.local` is git-ignored.
 
 Docs: [data model](docs/data-model.md) · [activation plan](docs/activation-plan.md) · [AI log](docs/ai-log.md) · [video script](docs/video-script.md)

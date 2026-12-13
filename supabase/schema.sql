@@ -99,7 +99,7 @@ create table contact (
   city            text,
   skin_type       text,            -- business layer: from the loyalty form
   created_by      text not null,   -- which pass minted this id
-  merged_into     bigint references contact(contact_id),  -- dead id → survivor
+  merged_into     bigint references contact(contact_id) deferrable initially deferred,  -- dead id → survivor
   merged_at       timestamptz,
   created_at      timestamptz default now()
 );
