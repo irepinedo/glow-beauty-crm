@@ -1,0 +1,36 @@
+{
+  "name": "glow-beauty-crm",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --import tsx --test lib/*.test.ts",
+    "data:generate": "tsx scripts/generate-data.ts",
+    "db:schema": "tsx --env-file=.env.local scripts/apply-schema.ts",
+    "load": "tsx --env-file=.env.local scripts/load.ts",
+    "resolve": "tsx --env-file=.env.local scripts/resolve.ts",
+    "evaluate": "tsx --env-file=.env.local scripts/evaluate.ts",
+    "db:setup": "npm run db:schema && npm run load && npm run resolve && npm run seed:segments && npm run evaluate",
+    "seed:segments": "tsx --env-file=.env.local scripts/seed-segments.ts"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "postgres": "^4.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5"
+  }
+}

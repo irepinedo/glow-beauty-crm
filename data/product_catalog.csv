@@ -1,0 +1,25 @@
+sku,product,category,price_eur,replenish_days
+SK-CLN-01,Gel limpiador suave 200ml,skincare,14.95,60
+SK-CLN-02,Agua micelar 400ml,skincare,11.50,60
+SK-MOI-01,Crema hidratante ácido hialurónico 50ml,skincare,29.90,60
+SK-MOI-02,Crema de noche reparadora 50ml,skincare,34.50,75
+SK-SER-01,Sérum vitamina C 30ml,skincare,39.00,45
+SK-SER-02,"Sérum retinol 0,3% 30ml",skincare,42.00,45
+SK-SPF-01,Protector solar facial SPF50 50ml,skincare,24.90,90
+SK-EYE-01,Contorno de ojos 15ml,skincare,27.50,90
+MK-FDT-01,Base de maquillaje fluida,makeup,32.00,120
+MK-MSC-01,Máscara de pestañas volumen,makeup,18.90,90
+MK-LIP-01,Barra de labios mate,makeup,16.50,
+MK-LIP-02,Bálsamo labial con color,makeup,9.95,
+MK-PAL-01,Paleta de sombras nude,makeup,38.00,
+MK-CON-01,Corrector alta cobertura,makeup,19.50,120
+FR-EDP-01,Eau de parfum floral 50ml,fragrance,64.00,
+FR-EDT-01,Eau de toilette cítrica 100ml,fragrance,48.00,
+FR-MST-01,Bruma corporal perfumada,fragrance,15.90,
+HC-SHP-01,Champú sin sulfatos 250ml,haircare,13.90,45
+HC-MSK-01,Mascarilla capilar nutritiva,haircare,17.50,60
+HC-OIL-01,Aceite capilar de argán,haircare,22.00,90
+BC-LOT-01,Loción corporal hidratante 400ml,bodycare,12.95,60
+BC-SCR-01,Exfoliante corporal de azúcar,bodycare,16.00,
+BC-HND-01,Crema de manos 75ml,bodycare,8.50,45
+GF-SET-01,Set regalo rutina facial,skincare,59.00,

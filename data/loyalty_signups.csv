@@ -1,0 +1,263 @@
+card_number,full_name,email,mobile,city,skin_type,signed_up_on,consent_email,consent_sms
+GB007007,Irene Molina ,,+34 664 925 083,Madrid,grasa,31/05/2025,N,S
+GB007014,Lucía Delgado Navarro,Lucia.delgado@example.com,(+34) 654 77 53 00,Madrid,normal,14/03/2026,S,N
+GB007021,OLGA GARRIDO,olgagarrido@correo.test,697-126-000,Madrid,seca,28/11/2023,N,S
+GB007028,Nuria Gallego,,655016534,Pozuelo de Alarcón,sensible,16/04/2026,S,N
+GB007035,Olga Suárez,olga.suarez41@example.com,668 150 510,Alcobendas,mixta,17/08/2026,SI,N
+GB007042,Alba Molina León,,697 437 329,Madrid,mixta,07/12/2024,S,N
+GB007049,Ainhoa Rodríguez,ainhoa.rodriguez@mail.test ,+34628722201,Madrid,grasa,11/07/2024,N,S
+GB007056,Rubén Blanco ,ruben.blanco66@mail.test,666345212,Pozuelo de Alarcón,normal,31/08/2024,S,N
+GB007063,Olga Hernández Jiménez ,,0034611722106,Pozuelo de Alarcón,grasa,09/09/2025,S,S
+GB007070,Eva Fernández Fernández ,eva.fernandez35@example.com,614854878,Madrid,sensible,30/08/2026,S,N
+GB007077,ROCÍO IBÁÑEZ GONZÁLEZ,ROCIOIBANEZ@BUZON.TEST,615874256,Getafe,seca,26/03/2024,S,S
+GB007084,Adrián Delgado Serrano ,,670565644,Madrid,sensible,21/06/2026,N,S
+GB007091,TERESA MEDINA, teresa.medina@mail.test,650479203,Madrid,grasa,02/06/2024,S,N
+GB007098,AITANA GUTIÉRREZ,,(+34) 646 24 01 83,Getafe,sensible,26/08/2025,N,N
+GB007105,HUGO ORTIZ VAZQUEZ,HUGO.ORTIZ71@CORREO.TEST,604 645 826,Getafe,sensible,27/11/2025,N,S
+GB007112,Eva Domínguez,,+34688124231,Pozuelo de Alarcón,sensible,11/01/2026,S,N
+GB007119,Jimena Díaz Cortés ,,699749123,Alcobendas,seca,13/04/2026,S,S
+GB007126,NOELIA MÉNDEZ,Noelia96@example.com,+34 694 508 081,Pozuelo de Alarcón,normal,03/11/2025,N,S
+GB007133,Carmen Herrera,Carmen.herrera@correo.test,614 169 094,Madrid,mixta,12/10/2024,S,N
+GB007140,Aitana Ruiz, aitana.ruiz30@correo.test,+34 684 583 191,Pozuelo de Alarcón,normal,04/11/2024,S,S
+GB007147,Hugo Romero,Hugo.romero20@buzon.test,(+34) 616 13 93 12,Madrid,grasa,04/05/2023,N,S
+GB007154,SARA GUERRERO,sara.guerrero@mail.test ,684-179-457,Alcobendas,seca,02/08/2025,N,N
+GB007161,ÁLVARO DELGADO PÉREZ,,686555592,Madrid,sensible,12/03/2026,S,S
+GB007168,ÓSCAR MUÑOZ HERNÁNDEZ,oscar.munoz@example.com,+34608540987,Madrid,grasa,19/04/2023,S,N
+GB007175,Sergio Moreno,,645639465,Alcobendas,grasa,15/12/2023,N,N
+GB007182,Verónica Cano Alonso,Veronica.cano68@mail.test,612 383 012,Getafe,normal,02/07/2026,N,N
+GB007189,NOELIA ÁLVAREZ,,633 957 375,Leganés,mixta,02/02/2026,No,N
+GB007196,Martina García,martina.garcia@example.com,690100242,Leganés,grasa,03/05/2024,S,S
+GB007203,BEATRIZ DELGADO DIAZ,Beatriz.delgado55@buzon.test,646523164,Alcobendas,normal,03/10/2026,S,N
+GB007210,Nerea Díaz ,NEREA.DIAZ@BUZON.TEST,655246655,Madrid,mixta,01/01/2024,N,N
+GB007217,Carmen Martínez, carmenmartinez@correo.test,+34 697 322 748,Pozuelo de Alarcón,mixta,20/01/2024,SI,N
+GB007224,CELIA MOLINA,,0034623789007,Madrid,mixta,17/08/2026,N,S
+GB007231,Olga Cabrera,OCABRERA@EXAMPLE.COM,0034683190991,Getafe,sensible,29/08/2026,N,N
+GB007238,INÉS CORTÉS MÉNDEZ,ines.cortes@example.com ,630870727,Madrid,grasa,24/12/2025,S,N
+GB007245,JIMENA SUÁREZ SÁNCHEZ,,0034624418810,Alcobendas,normal,01/12/2025,N,S
+GB007252,Paula Garrido Prieto,,657925548,Madrid,mixta,18/04/2025,S,S
+GB007259,Ainhoa Vázquez Marín,,688813850,Alcobendas,mixta,04/03/2024,N,N
+GB007266,Carmen Muñoz , carmen92@buzon.test,679147497,Madrid,mixta,13/03/2026,S,N
+GB007273,AINHOA ORTIZ,ainhoa_ortiz@example.com ,664-564-072,Getafe,mixta,30/03/2026,N,N
+GB007280,Lucía Rodríguez ,,0034658863173,Madrid,sensible,23/09/2024,N,N
+GB007287,NOELIA MORALES,,+34695881425,Madrid,normal,14/01/2025,N,S
+GB007294,Inés León ,inesleon@mail.test,662931563,Leganés,grasa,24/11/2023,N,N
+GB007301,LEIRE MUNOZ,Lmunoz@example.com,+34656366514,Getafe,sensible,28/06/2024,S,N
+GB007308,Lorena Álvarez García,,623679361,Madrid,grasa,14/12/2023,N,S
+GB007315,Inés Calvo,,0034644722318,Madrid,seca,10/11/2026,S,N
+GB007322,RAÚL NAVARRO DOMÍNGUEZ, rnavarro@example.com,641 973 015,Alcobendas,normal,10/05/2026,S,N
+GB007329,INÉS LEÓN,,624-787-742,Madrid,mixta,11/02/2024,N,N
+GB007336,ÁLVARO HERRERA,,0034697831525,Madrid,mixta,06/06/2025,SI,N
+GB007343,VALERIA NAVARRO,,678367283,Alcobendas,normal,28/09/2025,S,N
+GB007350,Andrés Ortega ,,666808611,Leganés,seca,09/10/2025,N,N
+GB007357,633700808,,,Pozuelo de Alarcón,mixta,03/11/2025,N,S
+GB007364,Beatriz Suárez,beatrizsuarez@buzon.test,0034695774281,Madrid,grasa,07/02/2024,S,S
+GB007371,BEATRIZ ALVAREZ GALLEGO,beatriz.alvarez@example.com,630362255,Madrid,grasa,05/06/2024,S,N
+GB007378,Andrés Gutiérrez Ramírez ,,641627691,Pozuelo de Alarcón,seca,18/05/2026,n,N
+GB007385,Olga Ortiz ,,606402253,Leganés,mixta,22/10/2024,S,N
+GB007392,Silvia Suárez Prieto ,SILVIA.SUAREZ44@BUZON.TEST,698820521,Madrid,normal,02/12/2024,Sí,S
+GB007399,DANIEL ORTIZ,,(+34) 623 26 19 72,Madrid,seca,30/09/2026,Sí,N
+GB007406,Claudia Díaz Álvarez ,cdiaz@example.com ,(+34) 637 06 18 15,Madrid,mixta,25/06/2024,S,N
+GB007413,ELENA SUAREZ,elena_suarez@buzon.test,685 848 997,Madrid,mixta,15/06/2025,S,N
+GB007420,JULIA TORRES,,694 087 313,Madrid,seca,06/01/2026,S,N
+GB007427,JULIA LOZANO, julia.lozano32@mail.test,+34 653 928 128,Getafe,grasa,30/05/2025,S,N
+GB007434,NOELIA FERNANDEZ ALONSO,noelia70@mail.test,645039461,Madrid,mixta,16/07/2026,S,S
+GB007441,Noelia Medina ,NOELIAMEDINA@BUZON.TEST,(+34) 656 96 84 83,Getafe,sensible,29/07/2024,S,N
+GB007448,Andrea Santos Marín,andreasantos@mail.test,666-926-934,Madrid,grasa,31/09/2025,N,N
+GB007455,Lorena Domínguez,ldominguez@buzon.test ,+34685509029,Madrid,seca,03/10/2024,N,N
+GB007462,Mónica Marín ,mmarin@correo.test,(+34) 611 33 86 52,Madrid,seca,22/07/2025,S,N
+GB007469,IRENE PRIETO,irene_prieto@mail.test,+34656576794,Madrid,seca,26/01/2026,N,N
+GB007476,Andrés Díaz,,613-060-598,Madrid,normal,28/07/2023,N,N
+GB007483,Patricia Ramírez,,(+34) 601 33 51 12,Madrid,seca,31/01/2026,N,N
+GB007490,BEGOÑA PEÑA, bpena@mail.test,657-036-276,Madrid,normal,01/03/2026,S,N
+GB007497,Sofía Navarro Castro,Sofianavarro@buzon.test,663201025,Madrid,grasa,01/11/2025,N,S
+GB007504,Mónica García,,650-037-911,Pozuelo de Alarcón,grasa,09/03/2024,S,N
+GB007511,AINHOA IGLESIAS,,683826175,Madrid,normal,22/07/2025,S,S
+GB007518,SARA ROMERO,,609650480,Leganés,seca,01/12/2023,N,S
+GB007525,EVA IBANEZ,,+34664734786,Leganés,normal,29/09/2024,N,N
+GB007532,+34 644 269 486,sara_cano@correo.test,,Madrid,sensible,23/12/2024,S,N
+GB007539,SOFIA DIAZ NUNEZ,,662-773-237,Madrid,grasa,06/06/2026,S,N
+GB007546,ANDREA ALONSO DELGADO,andrea83@correo.test,613987393,Leganés,seca,04/03/2025,S,S
+GB007553,NEREA ORTEGA,nerea.ortega@mail.test,693 123 135,Madrid,normal,23/05/2026,S,S
+GB007560,Julia Navarro Peña,,+34640188957,Madrid,sensible,09/05/2023,S,N
+GB007567,CARMEN SANCHEZ,,667 174 030,Alcobendas,mixta,13/04/2024,S,N
+GB007574,Mónica Ramos ,monicaramos@correo.test,608666802,Madrid,sensible,14/07/2026,S,N
+GB007581,Claudia Calvo,,+34 699 118 098,Pozuelo de Alarcón,grasa,15/12/2024,S,S
+GB007588,VALERIA SÁNCHEZ, vsanchez@example.com,(+34) 689 46 00 22,Madrid,grasa,26/05/2023,S,N
+GB007595,Sara Medina,sara_medina@example.com ,0034663769736,Madrid,sensible,28/05/2024,S,N
+GB007602,Lorena Moreno Cruz,,(+34) 628 35 44 63,Madrid,mixta,14/09/2023,N,N
+GB007609,DAVID RUIZ,david81@example.com,+34664445566,Madrid,sensible,10/04/2025,S,N
+GB007616,HUGO LOPEZ,hugo.lopez@correo.test,+34699644755,Madrid,seca,11/12/2024,S,N
+GB007623,Sergio Díaz,SERGIO77@BUZON.TEST,+34644902142,Getafe,sensible,05/12/2025,Sí,N
+GB007630,LEIRE ORTEGA FERNANDEZ,,0034600750060,Madrid,seca,28/10/2026,N,N
+GB007637,María Muñoz Fernández ,,(+34) 693 99 47 04,Madrid,normal,03/04/2025,S,S
+GB007644,PAULA ORTEGA,,649138807,Alcobendas,mixta,18/05/2025,N,N
+GB007651,Jimena Gallego Iglesias,,(+34) 608 83 96 57,Madrid,normal,09/03/2026,S,N
+GB007658,Alba García ,,698 635 863,Madrid,sensible,03/11/2025,S,S
+GB007665,JAVIER RUIZ,javier.ruiz66@mail.test,+34 699 230 017,Madrid,mixta,02/05/2026,n,S
+GB007672,RAQUEL CASTRO SANZ, raquel_castro@example.com,0034615803569,Pozuelo de Alarcón,mixta,21/11/2025,N,N
+GB007679,AINHOA CORTES RAMOS,ainhoacortes@correo.test,+34669179779,Getafe,seca,17/08/2025,S,S
+GB007686,Julia Peña ,juliapena@mail.test,612847527,Pozuelo de Alarcón,mixta,21/06/2024,n,S
+GB007693,Martina Díaz Guerrero ,,+34 639 094 207,Madrid,normal,04/05/2025,S,N
+GB007700,Julia Sanz ,,+34 650 184 778,Alcobendas,mixta,05/07/2025,N,N
+GB007707,DANIEL ÁLVAREZ ALONSO,Dalvarez@buzon.test,699713645,Madrid,normal,03/03/2025,No,S
+GB007714,PABLO HERNANDEZ,pablohernandez@correo.test ,695551565,Madrid,seca,19/06/2026,S,N
+GB007721,TERESA MORALES,teresa.morales92@mail.test,+34657967877,Pozuelo de Alarcón,grasa,28/12/2024,S,S
+GB007728,Nerea Herrera,,679-319-135,Madrid,mixta,19/02/2025,S,S
+GB007735,Laura Vidal Díaz ,Laura.vidal81@example.com,606667587,Madrid,mixta,29/09/2025,N,N
+GB007742,LUCIA MEDINA,,+34622218263,Leganés,mixta,16/08/2025,N,N
+GB007749,MARTINA LOPEZ,,0034674978198,Leganés,grasa,15/12/2024,S,S
+GB007756,CRISTINA MORENO GUERRERO,,+34 651 218 892,Pozuelo de Alarcón,seca,04/02/2025,S,S
+GB007763,Álvaro Núñez,ANUNEZ@MAIL.TEST,653 037 855,Madrid,sensible,23/04/2024,s,N
+GB007770,CELIA CASTILLO,celiacastillo@correo.test ,0034681220132,Leganés,normal,29/11/2024,N,S
+GB007777,MARTINA MORENO,martinamoreno@mail.test,656992827,Madrid,sensible,18/05/2025,N,N
+GB007784,Irene Molina,irenemolina@mail.test,+34 613 929 126,Madrid,sensible,21/10/2026,S,S
+GB007791,NOELIA JIMENEZ, noelia95@example.com,0034625234047,Getafe,normal,28/12/2025,S,N
+GB007798,Celia Molina ,CELIA_MOLINAX@MAIL.TEST,+34633261523,Getafe,normal,13/08/2024,S,S
+GB007805,Sara Méndez , sara72@mail.test,0034646148185,Getafe,normal,03/01/2026,N,S
+GB007812,LUCIA MARIN ALONSO,luciamarin@correo.test ,650958716,Madrid,grasa,02/09/2026,S,N
+GB007819,Ainhoa Ramos Gallego,aramos@buzon.test,(+34) 698 31 72 23,Madrid,grasa,17/09/2025,N,S
+GB007826,658811572,,,Madrid,seca,28/08/2024,N,N
+GB007833,Ainhoa López Martínez,ainhoa.lopez@example.com ,+34 681 073 621,Getafe,mixta,19/03/2025,N,S
+GB007840,Pilar Pérez ,pilar.perez91@example.com,(+34) 676 75 37 88,Madrid,grasa,08/04/2026,N,S
+GB007847,Valeria Sanz Suárez,valeria95@mail.test,+34 619 983 518,Madrid,grasa,11/07/2023,S,S
+GB007854,Marta Delgado,Marta_delgado@example.com,(+34) 678 70 05 03,Madrid,seca,06/08/2026,N,N
+GB007861,Ainhoa Vázquez,ainhoavazquez@correo.test,646905550,Madrid,mixta,26/06/2025,S,S
+GB007868,Marcos García,marcosgarcia@buzon.test ,0034615336027,Pozuelo de Alarcón,grasa,13/10/2026,S,S
+GB007875,Carmen Cano Delgado,,607567257,Pozuelo de Alarcón,sensible,01/11/2025,N,N
+GB007882,Leire Fernández Ortiz ,LFERNANDEZ@EXAMPLE.COM,689 600 362,Madrid,sensible,30/02/2024,N,N
+GB007889,Irene Álvarez,IRENE76@EXAMPLE.COM,0034618133758,Leganés,mixta,24/01/2025,N,N
+GB007896,Javier López,javierlopez@buzon.test,619 159 785,Madrid,mixta,18/11/2023,N,N
+GB007903,LEIRE IBÁÑEZ IGLESIAS,,(+34) 637 38 04 42,Getafe,mixta,04/04/2025,N,S
+GB007910,INÉS GARRIDO,igarridox@buzon.test,634-382-855,Madrid,normal,18/08/2026,S,S
+GB007917,INÉS MARÍN,Ines.marin66@correo.test,0034657569229,Alcobendas,grasa,25/01/2026,S,S
+GB007924,Celia Iglesias , celia.iglesiasx78@example.com,(+34) 609 00 56 95,Pozuelo de Alarcón,grasa,11/03/2026,s,N
+GB007931,Nuria Torres Medina, nuria.torresx9@example.com,+34 620 065 259,Madrid,sensible,17/11/2026,S,N
+GB007938,Sara Álvarez Muñoz,Salvarez@buzon.test,614 120 567,Leganés,mixta,15/07/2026,S,N
+GB007945,Lorena Blanco Moreno,lblanco@example.com ,664373255,Madrid,normal,17/04/2025,S,S
+GB007952,632-387-503,begona_gutierrez@buzon.test ,,Madrid,seca,22/08/2026,N,N
+GB007959,Beatriz Martínez Santos,beatriz75@example.com,+34 608 266 631,Madrid,sensible,26/05/2026,S,N
+GB007966,Marta Gallego ,,+34 665 191 632,Alcobendas,sensible,26/05/2026,S,N
+GB007973,Valeria Domínguez Ramírez ,VALERIA_DOMINGUEZ@BUZON.TEST,626093203,Pozuelo de Alarcón,sensible,21/10/2023,S,N
+GB007980,LUCÍA LEÓN, lucialeon@buzon.test,0034676320172,Madrid,normal,20/03/2025,Sí,S
+GB007987,RUBÉN GUTIÉRREZ,Ruben.gutierrez77@buzon.test,615-177-643,Getafe,normal,14/11/2024,S,N
+GB007994,BEATRIZ NÚÑEZ SANTOS,beatriz.nunezx@example.com,+34602675685,Madrid,grasa,08/09/2024,Sí,S
+GB008001,Mónica Delgado ,,+34635808838,Getafe,seca,01/05/2024,S,N
+GB008008,Leire Ortiz,,+34696147427,Madrid,sensible,22/11/2024,S,S
+GB008015,NEREA MORENO,,640948020,Madrid,mixta,25/04/2024,N,S
+GB008022,Noelia Cruz, noelia_cruz@correo.test,645195885,Madrid,mixta,16/06/2024,S,N
+GB008029,RAUL RODRIGUEZ,raul92@mail.test,+34669634947,Pozuelo de Alarcón,grasa,26/02/2026,N,N
+GB008036,SARA DOMÍNGUEZ LOZANO,SARA91@EXAMPLE.COM,629137235,Madrid,seca,16/11/2026,S,S
+GB008043,Lorena Torres,lorena_torres@example.com,670164140,Madrid,grasa,29/08/2024,S,S
+GB008050,PILAR RUIZ,pilar_ruizx@buzon.test ,(+34) 655 48 24 80,Pozuelo de Alarcón,grasa,16/06/2025,S,S
+GB008057,Paula Ortiz,paula.ortiz93@correo.test,(+34) 601 37 58 54,Pozuelo de Alarcón,normal,28/04/2026,N,S
+GB008064,+34 645 028 989, lmunoz@mail.test,,Madrid,grasa,06/10/2024,S,N
+GB008071,(+34) 671 71 03 10,iruiz@mail.test,,Getafe,grasa,30/11/2026,S,N
+GB008078,EVA GÓMEZ,evagomez@buzon.test,0034602143652,Pozuelo de Alarcón,grasa,31/06/2024,N,S
+GB008085,Leire Sánchez,leire_sanchez@correo.test ,683-671-698,Madrid,seca,13/06/2024,S,N
+GB008092,Sara Santos , sara99@example.com,680-796-718,Leganés,seca,19/08/2025,S,S
+GB008099,BEGOÑA CRUZ,begona82@correo.test ,684 431 897,Madrid,normal,25/11/2026,N,S
+GB008106,Sofía Molina, sofia.molina38@example.com,680007786,Getafe,mixta,11/04/2026,N,N
+GB008113,CELIA CALVO,CELIA87@MAIL.TEST,608-807-490,Madrid,mixta,09/03/2026,N,S
+GB008120,Laura Molina,laura.molina@mail.test,655398568,Alcobendas,grasa,14/02/2026,N,N
+GB008127,CARMEN MARTÍNEZ,CARMEN.MARTINEZ@EXAMPLE.COM,+34605078066,Pozuelo de Alarcón,seca,05/05/2026,S,N
+GB008134,Julia Ortiz,,+34689305546,Getafe,grasa,22/07/2024,n,S
+GB008141,Álvaro Guerrero,,0034640625336,Pozuelo de Alarcón,normal,26/11/2023,S,N
+GB008148,Jorge García,JORGE.GARCIA53@CORREO.TEST,606995891,Madrid,grasa,09/02/2025,S,S
+GB008155,Lucía Cruz Castillo,,603-432-003,Madrid,seca,25/07/2026,N,N
+GB008162,Nuria Jiménez,,665132021,Madrid,seca,07/10/2024,N,N
+GB008169,Begoña Santos García ,begonasantos@example.com,+34626072957,Alcobendas,seca,02/04/2026,S,S
+GB008176,RAQUEL MOLINA,,615 251 408,Madrid,mixta,05/05/2025,N,N
+GB008183,MARIA ALVAREZ NAVARRO,mariaalvarez@buzon.test ,(+34) 659 51 35 71,Madrid,mixta,02/10/2026,N,N
+GB008190,NOELIA PRIETO,noelia.prieto@example.com ,(+34) 699 23 72 82,Madrid,grasa,05/09/2026,S,N
+GB008197,Ainhoa Suárez ,ainhoa.suarez14@correo.test,660-423-455,Leganés,grasa,08/12/2026,N,S
+GB008204,IRENE ALONSO ORTEGA,irene_alonsox@example.com,(+34) 611 33 92 64,Leganés,normal,09/01/2026,S,S
+GB008211,Nuria Torres,nuria.torres19@example.com,+34688036213,Pozuelo de Alarcón,seca,11/08/2026,S,N
+GB008218,Daniel Ramos Blanco ,Daniel_ramos@buzon.test,645 816 203,Madrid,seca,25/06/2026,n,N
+GB008225,Silvia Peña,silvia.pena34@buzon.test,+34645679930,Leganés,seca,24/09/2024,S,S
+GB008232,Julia Cano,,+34611750466,Leganés,seca,15/04/2024,S,N
+GB008239,Laura Sanz,laura.sanz73@example.com ,+34686992006,Getafe,grasa,02/02/2024,N,S
+GB008246,JIMENA CASTILLO VÁZQUEZ,jimenacastillo@buzon.test ,(+34) 677 86 31 53,Leganés,seca,31/04/2025,S,N
+GB008253,NOELIA CABRERA CRUZ, noelia_cabrerax@mail.test,0034663109088,Getafe,seca,09/07/2024,S,S
+GB008260,CRISTINA MARTÍNEZ,,+34 659 222 992,Madrid,sensible,14/07/2026,S,N
+GB008267,+34691754239,ruben85@correo.test,,Pozuelo de Alarcón,grasa,22/08/2026,S,S
+GB008274,Olga Gutiérrez ,olga93@example.com,+34655166767,Getafe,seca,03/09/2023,S,N
+GB008281,Jorge Sanz ,jorge93@mail.test,0034644118799,Madrid,normal,26/04/2024,S,N
+GB008288,OLGA BLANCO,Olgablanco@mail.test,603-197-582,Madrid,seca,14/08/2023,S,S
+GB008295,NEREA MORENO NÚÑEZ,nmoreno@mail.test,(+34) 667 85 72 17,Getafe,sensible,31/02/2025,N,N
+GB008302,ELENA MEDINA,ELENA_MEDINA@EXAMPLE.COM,694 795 935,Alcobendas,seca,18/10/2025,N,N
+GB008309,Celia Medina,cmedina@buzon.test,0034613359029,Madrid,sensible,23/01/2026,S,S
+GB008316,HUGO ROMERO RUBIO,hugo92@buzon.test,(+34) 602 38 99 39,Madrid,seca,18/05/2026,N,N
+GB008323,VALERIA GARRIDO,valeria86@mail.test ,672155130,Madrid,mixta,20/08/2024,S,S
+GB008330,Inés Sanz ,ines.sanz@example.com,653985500,Alcobendas,mixta,14/11/2025,S,N
+GB008337,ALVARO MARTIN MARTIN,,678-021-410,Madrid,grasa,04/11/2023,S,N
+GB008344,MARTA PEREZ,mperez@correo.test,(+34) 602 32 01 59,Getafe,mixta,09/07/2025,Sí,N
+GB008351,Marcos Fernández ,marcos.fernandez13@correo.test,614441703,Pozuelo de Alarcón,mixta,23/10/2026,S,N
+GB008358,JIMENA PEREZ RUBIO, jimena_perez@buzon.test,(+34) 644 14 41 36,Madrid,sensible,24/06/2024,N,N
+GB008365,IRENE GUTIÉRREZ,irene.gutierrez@mail.test,633 553 377,Madrid,seca,08/06/2023,N,N
+GB008372,AITANA GUERRERO,Aitana70@correo.test,0034642083241,Leganés,seca,24/02/2024,N,N
+GB008379,JORGE RUBIO, jorgerubio@mail.test,611544585,Madrid,sensible,05/09/2025,S,N
+GB008386,Laura Ibáñez ,lauraibanez@mail.test ,0034664569456,Madrid,mixta,31/08/2024,S,S
+GB008393,Pilar Cano,pcanox@correo.test ,608 400 093,Madrid,grasa,24/11/2024,N,S
+GB008400,ALBA LOPEZ,albalopez@mail.test,651102153,Madrid,sensible,09/06/2023,N,N
+GB008407,PAULA BLANCO GUERRERO,Paula80@mail.test,631004699,Getafe,seca,16/09/2023,S,N
+GB008414,IRENE JIMÉNEZ,irene99@buzon.test,683472427,Alcobendas,normal,01/01/2024,N,S
+GB008421,Inés Guerrero,Ines.guerrero81@buzon.test,+34642521859,Madrid,seca,19/11/2024,S,S
+GB008428,HUGO FERNÁNDEZ CALVO,hugo.fernandez@correo.test,0034611492533,Madrid,seca,09/02/2025,S,N
+GB008435,MARTINA ORTIZ ORTEGA,martina_ortiz@example.com,681 126 390,Madrid,seca,09/02/2026,S,S
+GB008442,Silvia Sanz Herrera, silvia86@example.com,616334494,Getafe,mixta,05/11/2024,N,N
+GB008449,Teresa Cortés,Tcortes@example.com,+34 646 986 486,Leganés,normal,12/05/2024,S,N
+GB008456,Verónica Vázquez Iglesias ,veronica.vazquez@buzon.test,(+34) 686 84 88 86,Leganés,sensible,29/05/2024,S,S
+GB008463,Claudia Muñoz Marín,claudiamunoz@buzon.test ,622 848 878,Getafe,sensible,22/06/2026,S,S
+GB008470,Patricia Cruz Iglesias,PATRICIA_CRUZ@EXAMPLE.COM,0034664938607,Pozuelo de Alarcón,sensible,03/09/2023,S,N
+GB008477,Julia León Ortiz,jleon@buzon.test,664-052-904,Madrid,seca,25/02/2023,S,N
+GB008484,SARA GARRIDO,sgarrido@correo.test,0034687443445,Alcobendas,sensible,20/10/2024,S,N
+GB008491,Verónica Ramírez,VERONICA_RAMIREZ@MAIL.TEST,648400185,Leganés,grasa,31/08/2024,S,N
+GB008498,INÉS ÁLVAREZ,ialvarez@correo.test,+34 631 654 502,Madrid,mixta,23/09/2026,S,N
+GB008505,Álvaro Molina ,ALVARO72@CORREO.TEST,670 784 263,Madrid,grasa,30/08/2023,S,N
+GB008512,Silvia Suárez Sanz, silvia.suarez@correo.test,649892663,Madrid,mixta,17/07/2024,No,N
+GB008519,CARMEN LÓPEZ,clopez@correo.test ,641815117,Getafe,sensible,11/07/2024,N,S
+GB008526,ANA MOLINA,ANAMOLINA@EXAMPLE.COM,676-758-172,Madrid,normal,12/01/2025,S,N
+GB008533,Verónica Suárez Díaz ,Veronica84@example.com,(+34) 653 99 07 44,Madrid,seca,25/04/2024,S,N
+GB008540,Silvia Álvarez ,salvarez@example.com,636927529,Madrid,seca,16/02/2023,S,N
+GB008547,PABLO CALVO,pablo_calvo@mail.test,615588216,Madrid,grasa,12/03/2025,N,S
+GB008554,Valeria Iglesias ,valeria_iglesias@correo.test,+34611131555,Getafe,mixta,19/09/2023,S,N
+GB008561,Inés Navarro,ines.navarro@correo.test,652-118-363,Madrid,sensible,28/11/2025,N,N
+GB008568,Andrea González ,ANDREA_GONZALEZ@EXAMPLE.COM,0034670886495,Alcobendas,grasa,30/08/2023,N,N
+GB008575,RAQUEL GALLEGO NÚÑEZ,raquel99@example.com,(+34) 645 33 23 14,Madrid,grasa,14/07/2024,S,N
+GB008582,Cristina Ramírez , cristinaramirez@buzon.test,640 610 552,Alcobendas,normal,07/11/2026,S,N
+GB008589,LORENA RUIZ, lorenaruiz@example.com,0034669433027,Pozuelo de Alarcón,normal,12/08/2023,S,S
+GB008596,PAULA MUNOZ,paulamunoz@mail.test,+34677672055,Madrid,grasa,18/03/2023,N,S
+GB008603,Leire Delgado, leire79@example.com,(+34) 678 34 59 73,Getafe,seca,26/12/2024,N,S
+GB008610,PAULA SERRANO GIL,paula85@mail.test,0034689401459,Madrid,seca,22/03/2025,S,S
+GB008617,MARÍA SERRANO ORTEGA,maria.serrano@mail.test,+34 689 277 577,Madrid,seca,02/05/2023,S,S
+GB008624,LUCÍA DELGADO SANZ,LUCIA.DELGADO@CORREO.TEST,669-810-181,Madrid,mixta,20/09/2026,S,S
+GB008631,ANDREA ALONSO,andrea.alonso85@mail.test,+34 689 573 059,Leganés,grasa,12/12/2024,S,N
+GB008638,Mónica Herrera Moreno,Monica_herrera@mail.test,646050338,Pozuelo de Alarcón,sensible,25/02/2025,N,N
+GB008645,0034646254647,lucia.cruz@example.com,,Getafe,mixta,12/09/2024,S,N
+GB008652,OLGA RUBIO GUTIÉRREZ,olga.rubio26@buzon.test,+34621110434,Getafe,seca,20/03/2026,S,N
+GB008659,JORGE PÉREZ IGLESIAS,jperez@example.com ,645815000,Leganés,seca,27/02/2025,S,S
+GB008666,Inés Gallego,Inesgallego@mail.test,626601575,Madrid,mixta,28/10/2024,N,N
+GB008673,EVA RAMOS,EVA.RAMOS@EXAMPLE.COM,0034657598224,Getafe,seca,26/05/2024,s,S
+GB008680,Sofía Serrano Martín, sofiaserrano@example.com,676 487 212,Leganés,seca,14/10/2025,S,S
+GB008687,Ana Cabrera ,anacabrera@example.com,+34 610 244 260,Alcobendas,seca,05/08/2026,S,S
+GB008694,Julia Cabrera,julia.cabrera54@correo.test,+34 650 889 004,Alcobendas,normal,05/12/2023,S,N
+GB008701,VALERIA LEÓN, valeria.leon@buzon.test,647-063-145,Getafe,normal,13/09/2026,S,S
+GB008708,Javier Medina Jiménez,javier99@example.com,+34659487274,Leganés,grasa,05/10/2023,S,N
+GB008715,Patricia Iglesias ,piglesias@mail.test ,+34644288798,Alcobendas,normal,09/08/2025,S,S
+GB008722,Lucía López Marín,Pilarlopez@example.com,(+34) 616 46 94 11,Madrid,grasa,19/04/2026,N,S
+GB008729,Olga Santos , tsantos@correo.test,625 539 706,Madrid,grasa,24/03/2026,S,S
+GB008736,ROCIO SANCHEZ,maria76@buzon.test,654660889,Madrid,normal,17/02/2026,S,N
+GB008743,Aitana Méndez Cruz,Marta85@example.com,687-908-618,Madrid,normal,24/07/2026,N,N
+GB008750,JULIA SANZ,,670460301,Alcobendas,mixta,27/06/2025,N,N
+GB008757,NOELIA MORALES,,640271487,Madrid,normal,26/05/2024,S,N
+GB008764,SERGIO MORENO,,658-076-556,Alcobendas,grasa,02/08/2023,N,S
+GB008771,Ainhoa Iglesias ,,(+34) 624 65 11 89,Madrid,normal,11/12/2023,S,N
+GB008778,Julia Navarro Peña ,,697049502,Madrid,sensible,18/09/2023,N,N
+GB008785,CARMEN MARTÍNEZ,,631533016,Pozuelo de Alarcón,mixta,02/08/2024,S,N
+GB008792,Patricia Ramírez,,620 735 401,Madrid,seca,04/11/2025,N,S
+GB008799,AINHOA CORTES RAMOS,,660801590,Getafe,seca,21/02/2025,N,S
+GB008806,NURIA GALLEGO,,(+34) 694 56 63 10,Pozuelo de Alarcón,sensible,18/08/2024,S,N
+GB008813,Nerea Herrera ,,+34 625 515 851,Madrid,mixta,26/05/2026,S,S
+GB008820,Carmen Herrera,,656539897,Madrid,normal,25/10/2024,S,N
+GB008827,ALVARO DELGADO PEREZ,,(+34) 624 59 50 59,Madrid,sensible,20/10/2026,S,N
+GB008834,Noelia Medina ,,(+34) 659 87 61 01,Getafe,normal,05/05/2024,N,N

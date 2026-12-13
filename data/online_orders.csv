@@ -1,0 +1,687 @@
+order_id,customer_email,first_name,last_name,phone,city,ordered_at,sku,product,amount_eur,email_marketing
+WEB-100201, veronica_perez@mail.test,Verónica,Pérez Domínguez,656-021-258,Málaga,2023-07-11T18:25:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100202,Ainhoa.santos26@buzon.test,Ainhoa,Santos Jiménez,+34604779153,Murcia,2024-04-12T11:04:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100203,lprieto@buzon.test ,Laura,Prieto,+34 627 360 343,Palma,2026-05-04T11:31:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,opt_in
+WEB-100204,lprieto@buzon.test,Laura,Prieto,627 360 343,Palma,2026-06-21T09:01:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,59.80,
+WEB-100205,LPRIETO@BUZON.TEST,Laura,Prieto,0034627360343,Palma,2026-07-03T19:03:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100206,lprieto@buzon.test,Laura,Prieto,,Palma,2026-07-08T17:30:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100207,LPRIETO@BUZON.TEST,Laura,Prieto,,Palma,2026-08-01T13:09:00,HC-OIL-01,Aceite capilar de argán,44.00,
+WEB-100208,LAURAHERRERA@EXAMPLE.COM,Laura,Herrera,690056790,A Coruña,2025-05-15T14:41:00,SK-EYE-01,Contorno de ojos 15ml,23.38,opt_in
+WEB-100209,lauraherrera@example.com ,Laura,Herrera,,A Coruña,2025-09-01T19:23:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100210, raul.leon@example.com,Raúl,León Delgado,+34653298975,Granada,2024-06-19T20:25:00,MK-LIP-01,Barra de labios mate,33.00,opt_in
+WEB-100211,RAUL.LEON@EXAMPLE.COM,Raúl,León Delgado,653 298 975,Granada,2024-08-14T09:13:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100212,raul.leon@example.com,Raúl,León Delgado,653298975,Granada,2025-01-03T10:05:00,FR-EDT-01,Eau de toilette cítrica 100ml,96.00,
+WEB-100213,,Raúl,León Delgado,653298975,Granada,2025-01-13T11:14:00,SK-MOI-02,Crema de noche reparadora 50ml,69.00,
+WEB-100214, evaperez@correo.test,Eva,Pérez,,Pamplona,2024-12-03T15:28:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,opt_in
+WEB-100215, evaperez@correo.test,Eva,Pérez,,Pamplona,2025-01-18T10:15:00,MK-FDT-01,Base de maquillaje fluida,64.00,
+WEB-100216,evaperez@correo.test,Eva,Pérez,(+34) 645 43 95 54,Pamplona,2025-01-20T09:21:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100217,Evaperez@correo.test,Eva,Pérez,,Pamplona,2025-03-01T15:46:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100218,Evaperez@correo.test,Eva,Pérez,645439554,Pamplona,2025-03-04T13:39:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100219,Ines_perez@correo.test,Inés,Pérez Gil,602 826 374,Alicante,2026-11-14T13:06:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100220,Elena_lozano@example.com,Elena,Lozano,622528786,Sevilla,2025-05-28T13:07:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100221,beatriz.alonso@mail.test,Beatriz,Alonso,,Granada,2026-06-09T12:11:00,SK-SER-01,Sérum vitamina C 30ml,39.00,opt_in
+WEB-100222,beatriz.alonso@mail.test,Beatriz,Alonso,+34 619 805 161,Granada,2026-11-15T18:49:00,SK-SER-02,"Sérum retinol 0,3% 30ml",35.70,
+WEB-100223,MARIA76@BUZON.TEST,María,Sánchez,+34 606 134 966,Valencia,2025-01-17T17:50:00,FR-EDT-01,Eau de toilette cítrica 100ml,96.00,
+WEB-100224,maria76@buzon.test,María,Sánchez,606134966,Valencia,2025-03-19T13:00:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100225,maria76@buzon.test,María,Sánchez,606-134-966,Valencia,2025-04-15T20:26:00,SK-SER-01,Sérum vitamina C 30ml,33.15,
+WEB-100226,MARIA76@BUZON.TEST,María,Sánchez,,Valencia,2025-08-29T11:47:00,BC-SCR-01,Exfoliante corporal de azúcar,32.00,
+WEB-100227,mariamoreno@mail.test,María,Moreno,,Bilbao,2026-11-27T17:04:00,FR-MST-01,Bruma corporal perfumada,15.90,opt_in
+WEB-100228,lorenacruz@buzon.test,Lorena,Cruz,,Málaga,2025-06-22T10:37:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100229,LORENACRUZ@BUZON.TEST,Lorena,Cruz,+34670718678,Málaga,2025-06-29T20:03:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100230,lorenacruz@buzon.test,Lorena,Cruz,+34 670 718 678,Málaga,2025-07-09T14:34:00,MK-FDT-01,Base de maquillaje fluida,64.00,
+WEB-100231,LORENACRUZ@BUZON.TEST,Lorena,Cruz,(+34) 670 71 86 78,Málaga,2025-10-09T12:35:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100232,llopez@buzon.test ,Lucía,López,+34 656 487 544,Santander,2024-08-11T16:52:00,FR-MST-01,Bruma corporal perfumada,27.03,opt_in
+WEB-100233,Llopez@buzon.test,Lucía,López,656487544,Santander,2024-12-05T20:13:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100234,celiaortega@example.com,Celia,Ortega,(+34) 683 95 88 84,Alicante,2026-05-07T15:51:00,MK-FDT-01,Base de maquillaje fluida,32.00,opt_in
+WEB-100235, lvazquez@buzon.test,Lucía,Vázquez Serrano,675-650-907,Santander,2024-01-15T14:49:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,opt_in
+WEB-100236,Begona_hernandez@example.com,Begoña,Hernández,0034653119082,Sevilla,2026-09-07T10:58:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100237,begona_hernandez@example.com,Begoña,Hernández,653119082,Sevilla,2026-09-15T09:34:00,SK-CLN-01,Gel limpiador suave 200ml,29.90,
+WEB-100238,begona_hernandez@example.com,Begoña,Hernández,653 119 082,Sevilla,2026-09-22T09:22:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100239, begona_hernandez@example.com,Begoña,Hernández,653119082,Sevilla,2026-10-23T14:30:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100240,NOELIA.GARRIDO@EXAMPLE.COM,Noelia,Garrido,,Murcia,2025-01-28T14:02:00,SK-SER-01,Sérum vitamina C 30ml,39.00,opt_in
+WEB-100241,noelia.garrido@example.com ,Noelia,Garrido,+34 665 610 269,Murcia,2025-02-12T16:14:00,SK-SPF-01,Protector solar facial SPF50 50ml,42.33,
+WEB-100242,noelia.garrido@example.com ,Noelia,Garrido,,Murcia,2025-11-04T09:01:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100243,noelia.garrido@example.com,Noelia,Garrido,665610269,Murcia,2025-11-28T12:42:00,SK-EYE-01,Contorno de ojos 15ml,23.38,
+WEB-100244,noelia.garrido@example.com,Noelia,Garrido,(+34) 665 61 02 69,Murcia,2026-10-01T14:14:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100245,Noelia.garrido@example.com,Noelia,Garrido,+34665610269,Murcia,2026-11-26T13:23:00,SK-CLN-02,Agua micelar 400ml,9.78,
+WEB-100246,ainhoa.guerrero@mail.test,Ainhoa,Guerrero Medina,643234481,Granada,2026-10-31T10:26:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,25.41,opt_in
+WEB-100247, ruben.alonso@mail.test,Rubén,Alonso Pérez,652-639-509,A Coruña,2026-03-18T16:02:00,MK-MSC-01,Máscara de pestañas volumen,18.90,opt_in
+WEB-100248,,Rubén,Alonso Pérez,652639509,A Coruña,2026-06-01T20:14:00,FR-EDT-01,Eau de toilette cítrica 100ml,96.00,
+WEB-100249,ruben.alonso@mail.test,Rubén,Alonso Pérez,652-639-509,A Coruña,2026-06-21T10:07:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100250,ruben.alonso@mail.test,Rubén,Alonso Pérez,+34 652 639 509,A Coruña,2026-07-27T15:13:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100251,RUBEN.ALONSO@MAIL.TEST,Rubén,Alonso Pérez,+34 652 639 509,A Coruña,2026-08-01T11:17:00,SK-CLN-01,Gel limpiador suave 200ml,29.90,
+WEB-100252,pjimenez@buzon.test,Patricia,Jiménez Medina,,Barcelona,2025-06-15T18:20:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100253,ainhoa_castillo@correo.test,Ainhoa,Castillo Sanz,0034645066639,Alicante,2023-10-05T19:56:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100254,ainhoa_castillo@correo.test,Ainhoa,Castillo Sanz,0034645066639,Alicante,2024-03-15T14:16:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100255,ainhoa_castillo@correo.test ,Ainhoa,Castillo Sanz,0034645066639,Alicante,2025-11-17T12:17:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100256,ainhoa_castillo@correo.test ,Ainhoa,Castillo Sanz,(+34) 645 06 66 39,Alicante,2026-06-26T13:39:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100257,ainhoa_castillo@correo.test,Ainhoa,Castillo Sanz,645066639,Alicante,2026-10-05T15:32:00,MK-PAL-01,Paleta de sombras nude,76.00,
+WEB-100258,ainhoa_castillo@correo.test,Ainhoa,Castillo Sanz,645066639,Alicante,2026-10-08T14:09:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100259,sergio99@buzon.test,Sergio,Prieto,,Málaga,2025-11-17T19:52:00,SK-CLN-02,Agua micelar 400ml,11.50,opt_in
+WEB-100260,SERGIO99@BUZON.TEST,Sergio,Prieto,633827162,Málaga,2025-11-28T12:25:00,GF-SET-01,Set regalo rutina facial,50.15,
+WEB-100261, sergio99@buzon.test,Sergio,Prieto,,Málaga,2026-01-21T09:38:00,BC-HND-01,Crema de manos 75ml,17.00,
+WEB-100262,Sergio99@buzon.test,Sergio,Prieto,633827162,Málaga,2026-03-14T18:28:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100263,SERGIO99@BUZON.TEST,Sergio,Prieto,0034633827162,Málaga,2026-05-25T18:00:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100264,sergio99@buzon.test,Sergio,Prieto,,Málaga,2026-06-13T17:36:00,SK-EYE-01,Contorno de ojos 15ml,23.38,
+WEB-100265,Raul95@correo.test,Raúl,Guerrero Rodríguez,,Zaragoza,2025-12-10T15:09:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100266,raul95@correo.test,Raúl,Guerrero Rodríguez,605992119,Zaragoza,2026-01-22T17:01:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100267,raul95@correo.test,Raúl,Guerrero Rodríguez,0034605992119,Zaragoza,2026-01-23T11:29:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100268, raul95@correo.test,Raúl,Guerrero Rodríguez,,Zaragoza,2026-02-05T12:17:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100269, raul95@correo.test,Raúl,Guerrero Rodríguez,,Zaragoza,2026-02-16T19:13:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100270, sofia.garcia@example.com,Sofía,García,+34 638 295 753,Murcia,2026-09-11T15:37:00,MK-LIP-01,Barra de labios mate,16.50,opt_in
+WEB-100271,Sofia.garcia@example.com,Sofía,García,,Murcia,2026-09-17T18:48:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100272,sofia.garcia@example.com,Sofía,García,638295753,Murcia,2026-10-25T11:47:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100273,Sofia.garcia@example.com,Sofía,García,,Murcia,2026-11-15T09:24:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100274,,Sofía,García,638 295 753,Murcia,2026-12-07T20:08:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100275,Carmen.vidal40@correo.test,Carmen,Vidal,607742414,Santander,2026-02-28T18:38:00,BC-HND-01,Crema de manos 75ml,8.50,opt_in
+WEB-100276,Mortiz@mail.test,Marta,Ortiz,633861507,Murcia,2026-06-08T11:00:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100277,beatriz.iglesias12@buzon.test ,Beatriz,Iglesias,+34676668477,Santander,2026-07-05T14:02:00,SK-SER-01,Sérum vitamina C 30ml,78.00,opt_in
+WEB-100278,beatriz.iglesias12@buzon.test ,Beatriz,Iglesias,676 668 477,Santander,2026-07-15T13:28:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100279,beatriz.iglesias12@buzon.test,Beatriz,Iglesias,0034676668477,Santander,2026-09-05T18:37:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100280, beatriz.iglesias12@buzon.test,Beatriz,Iglesias,,Santander,2026-09-14T12:09:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100281,BEATRIZ.IGLESIAS12@BUZON.TEST,Beatriz,Iglesias,+34676668477,Santander,2026-10-13T16:14:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100282,beatriz.iglesias12@buzon.test,Beatriz,Iglesias,676668477,Santander,2026-10-19T20:45:00,BC-SCR-01,Exfoliante corporal de azúcar,13.60,
+WEB-100283,raul76@mail.test,Raúl,Gutiérrez Hernández,(+34) 652 09 30 03,Bilbao,2026-07-06T16:06:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,59.80,opt_in
+WEB-100284,raul76@mail.test,Raúl,Gutiérrez Hernández,652-093-003,Bilbao,2026-07-30T18:23:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100285,Raul76@mail.test,Raúl,Gutiérrez Hernández,+34 652 093 003,Bilbao,2026-08-26T20:27:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100286,,Raúl,Gutiérrez Hernández,(+34) 652 09 30 03,Bilbao,2026-10-07T17:46:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100287,Raul76@mail.test,Raúl,Gutiérrez Hernández,652093003,Bilbao,2026-10-20T14:13:00,MK-PAL-01,Paleta de sombras nude,76.00,
+WEB-100288,elena71@mail.test,Elena,Sánchez Martínez,0034652453436,Bilbao,2026-11-09T15:26:00,MK-MSC-01,Máscara de pestañas volumen,37.80,opt_in
+WEB-100289, ines_gomez@buzon.test,Inés,Gómez Vidal,687516184,Zaragoza,2026-01-06T16:29:00,MK-MSC-01,Máscara de pestañas volumen,37.80,opt_in
+WEB-100290,ines_gomez@buzon.test,Inés,Gómez Vidal,,Zaragoza,2026-10-20T12:46:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100291,jcalvo@mail.test ,Julia,Calvo,650652404,Madrid,2025-07-04T20:23:00,FR-MST-01,Bruma corporal perfumada,15.90,opt_in
+WEB-100292,rocio.diaz96@mail.test,Rocío,Díaz,+34652551374,Valencia,2025-12-01T13:00:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100293, rocio.diaz96@mail.test,Rocío,Díaz,652551374,Valencia,2026-03-08T09:49:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100294,rocio.diaz96@mail.test ,Rocío,Díaz,0034652551374,Valencia,2026-03-22T09:01:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100295,maria_ramirez@buzon.test,María,Ramírez,,Valencia,2026-05-24T10:47:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100296,maria_ramirez@buzon.test ,María,Ramírez,(+34) 609 71 75 90,Valencia,2026-11-04T18:55:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100297,,Pilar,Méndez,614086000,Alicante,2026-03-29T13:54:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100298,pmendez@example.com,Pilar,Méndez,(+34) 614 08 60 00,Alicante,2026-08-30T16:44:00,SK-SER-02,"Sérum retinol 0,3% 30ml",35.70,
+WEB-100299, alba95@example.com,Alba,Ruiz,(+34) 649 90 98 38,Valencia,2023-12-14T17:53:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100300,claudia_ramirez@mail.test,Claudia,Ramírez,+34667542874,Zaragoza,2025-06-05T11:52:00,SK-EYE-01,Contorno de ojos 15ml,27.50,opt_in
+WEB-100301,pendiente,Nerea,García,,Alicante,2026-05-16T10:10:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100302,valeria.jimenez83@buzon.test,Valeria,Jiménez Sanz,,Valladolid,2025-05-16T14:49:00,SK-CLN-02,Agua micelar 400ml,11.50,opt_in
+WEB-100303, valeria.jimenez83@buzon.test,Valeria,Jiménez Sanz,(+34) 677 87 66 02,Valladolid,2026-02-14T09:42:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100304, valeria.jimenez83@buzon.test,Valeria,Jiménez Sanz,+34 677 876 602,Valladolid,2026-04-17T19:04:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100305,valeria.jimenez83@buzon.test,Valeria,Jiménez Sanz,677 876 602,Valladolid,2026-06-09T16:10:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100306,andrea.molina55@mail.test ,Andrea,Molina,+34680534643,Granada,2025-11-21T14:59:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100307,Veronicaguerrero@example.com,Verónica,Guerrero,0034656963819,Valencia,2026-10-30T10:14:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100308,raquel.gonzalez86@example.com,Raquel,González,692 103 844,Barcelona,2024-05-25T13:34:00,BC-HND-01,Crema de manos 75ml,8.50,opt_in
+WEB-100309, raquel.gonzalez86@example.com,Raquel,González,0034692103844,Barcelona,2024-08-10T20:01:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100310,marcosnavarro@correo.test,Marcos,Navarro,623 518 341,Sevilla,2026-06-11T15:18:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100311,RAUL_SANZ@MAIL.TEST,Raúl,Sanz,661614053,Sevilla,2026-04-29T16:03:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100312,raul_sanz@mail.test,Raúl,Sanz,0034661614053,Sevilla,2026-08-14T17:41:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100313,raul_sanz@mail.test,Raúl,Sanz,661614053,Sevilla,2026-10-19T14:31:00,GF-SET-01,Set regalo rutina facial,118.00,
+WEB-100314,raul_sanz@mail.test,Raúl,Sanz,661614053,Sevilla,2026-10-20T17:18:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100315,raul_sanz@mail.test ,Raúl,Sanz,(+34) 661 61 40 53,Sevilla,2026-11-30T17:34:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100316,lorenaserrano@example.com,Lorena,Serrano Medina,0034682830966,Alicante,2024-06-11T12:28:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100317, elena.ortiz@mail.test,Elena,Ortiz,,Madrid,2026-07-23T16:27:00,MK-LIP-02,Bálsamo labial con color,9.95,opt_in
+WEB-100318,ocruz@mail.test ,Olga,Cruz Calvo,+34 652 715 050,Bilbao,2026-06-29T20:33:00,HC-OIL-01,Aceite capilar de argán,22.00,opt_in
+WEB-100319,ocruz@mail.test ,Olga,Cruz Calvo,,Bilbao,2026-08-28T20:08:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100320,CARMEN.NAVARRO@MAIL.TEST,Carmen,Navarro,+34 693 497 378,Murcia,2026-09-08T16:14:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,opt_in
+WEB-100321,silvia.marin@buzon.test,Silvia,Marín,,Valladolid,2024-06-22T19:10:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,opt_in
+WEB-100322,Silvia.marin@buzon.test,Silvia,Marín,686481189,Valladolid,2024-09-23T11:12:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100323,silvia.marin@buzon.test ,Silvia,Marín,,Valladolid,2025-12-14T12:47:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100324,ELENAHERNANDEZ@CORREO.TEST,Elena,Hernández,,Zaragoza,2025-05-22T14:15:00,HC-OIL-01,Aceite capilar de argán,22.00,opt_in
+WEB-100325,,Elena,Hernández,610 939 558,Zaragoza,2025-09-10T20:52:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100326,ELENAHERNANDEZ@CORREO.TEST,Elena,Hernández,+34610939558,Zaragoza,2025-10-25T18:07:00,MK-FDT-01,Base de maquillaje fluida,54.40,
+WEB-100327,ELENAHERNANDEZ@CORREO.TEST,Elena,Hernández,,Zaragoza,2026-05-23T14:41:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100328,paulatorres@buzon.test ,Paula,Torres,645692215,Granada,2025-08-18T09:23:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100329,paulatorres@buzon.test,Paula,Torres,0034645692215,Granada,2026-06-18T13:31:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100330,Paulatorres@buzon.test,Paula,Torres,,Granada,2026-11-10T19:25:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100331, elena.morales@mail.test,Elena,Morales,,Valencia,2025-08-10T18:56:00,FR-MST-01,Bruma corporal perfumada,15.90,opt_in
+WEB-100332, elena.morales@mail.test,Elena,Morales,,Valencia,2025-11-16T10:01:00,BC-SCR-01,Exfoliante corporal de azúcar,32.00,
+WEB-100333, elena.morales@mail.test,Elena,Morales,,Valencia,2026-07-22T18:44:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100334,elena.morales@mail.test ,Elena,Morales,,Valencia,2026-08-04T17:21:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100335,sergio71@correo.test,Sergio,Martínez,0034683029270,Sevilla,2024-08-12T19:17:00,MK-CON-01,Corrector alta cobertura,19.50,opt_in
+WEB-100336,sergio71@correo.test,Sergio,Martínez,,Sevilla,2024-08-27T19:34:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100337, sergio71@correo.test,Sergio,Martínez,+34683029270,Sevilla,2024-09-03T16:46:00,HC-MSK-01,Mascarilla capilar nutritiva,35.00,
+WEB-100338,Sergio71@correo.test,Sergio,Martínez,683029270,Sevilla,2024-09-07T15:54:00,HC-SHP-01,Champú sin sulfatos 250ml,27.80,
+WEB-100339,Ana_sanchez@correo.test,Ana,Sánchez,0034651297180,Santander,2026-01-16T15:38:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100340,ana_sanchez@correo.test,Ana,Sánchez,+34 651 297 180,Santander,2026-04-18T20:55:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,
+WEB-100341,Ana_sanchez@correo.test,Ana,Sánchez,(+34) 651 29 71 80,Santander,2026-06-01T12:50:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100342,ANA_SANCHEZ@CORREO.TEST,Ana,Sánchez,+34651297180,Santander,2026-08-18T11:38:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100343,ana_sanchez@correo.test,Ana,Sánchez,,Santander,2026-09-10T11:55:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100344,adrian72@example.com,Adrián,Marín,620 205 868,Granada,2024-12-18T17:12:00,MK-MSC-01,Máscara de pestañas volumen,16.06,opt_in
+WEB-100345,ADRIAN72@EXAMPLE.COM,Adrián,Marín,,Granada,2025-01-31T15:41:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100346,adrian72@example.com ,Adrián,Marín,,Granada,2025-02-15T10:42:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100347,adrian72@example.com,Adrián,Marín,,Granada,2025-02-21T19:23:00,SK-SPF-01,Protector solar facial SPF50 50ml,42.33,opt_out
+WEB-100348,jimena84@example.com,Jimena,Ortiz Jiménez,,Alicante,2025-07-11T18:49:00,SK-CLN-02,Agua micelar 400ml,11.50,opt_in
+WEB-100349,jimena84@example.com,Jimena,Ortiz Jiménez,0034618720984,Alicante,2025-09-23T12:40:00,BC-LOT-01,Loción corporal hidratante 400ml,25.90,
+WEB-100350,jimena84@example.com,Jimena,Ortiz Jiménez,0034618720984,Alicante,2025-11-14T20:54:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100351,jimena84@example.com,Jimena,Ortiz Jiménez,(+34) 618 72 09 84,Alicante,2025-11-26T11:35:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100352,,Jimena,Ortiz Jiménez,0034618720984,Alicante,2026-06-16T09:51:00,HC-MSK-01,Mascarilla capilar nutritiva,14.88,
+WEB-100353, jimena84@example.com,Jimena,Ortiz Jiménez,+34618720984,Alicante,2026-11-03T19:45:00,BC-HND-01,Crema de manos 75ml,17.00,
+WEB-100354,davidserrano@mail.test,David,Serrano Navarro,667-877-679,Madrid,2025-10-12T20:14:00,GF-SET-01,Set regalo rutina facial,59.00,opt_in
+WEB-100355,Davidserrano@mail.test,David,Serrano Navarro,667877679,Madrid,2026-02-01T12:00:00,BC-SCR-01,Exfoliante corporal de azúcar,13.60,
+WEB-100356,nereanunez@correo.test,Nerea,Núñez,+34640376668,Madrid,2026-01-15T15:30:00,SK-CLN-02,Agua micelar 400ml,23.00,
+WEB-100357,nereanunez@correo.test,Nerea,Núñez,640376668,Madrid,2026-10-25T18:37:00,HC-MSK-01,Mascarilla capilar nutritiva,14.88,
+WEB-100358,Arubio@correo.test,Aitana,Rubio Ortega,,Málaga,2026-01-27T16:49:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100359,arubio@correo.test ,Aitana,Rubio Ortega,(+34) 605 85 02 44,Málaga,2026-02-26T17:38:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,
+WEB-100360,,Aitana,Rubio Ortega,(+34) 605 85 02 44,Málaga,2026-05-13T18:21:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100361,arubio@correo.test,Aitana,Rubio Ortega,605850244,Málaga,2026-06-20T19:22:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100362,Arubio@correo.test,Aitana,Rubio Ortega,,Málaga,2026-07-05T17:50:00,BC-SCR-01,Exfoliante corporal de azúcar,32.00,
+WEB-100363, arubio@correo.test,Aitana,Rubio Ortega,(+34) 605 85 02 44,Málaga,2026-07-13T14:14:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100364, claudia.torres@example.com,Claudia,Torres,,A Coruña,2023-08-26T16:42:00,MK-FDT-01,Base de maquillaje fluida,32.00,opt_in
+WEB-100365, claudia.torres@example.com,Claudia,Torres,,A Coruña,2024-02-26T19:43:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,25.41,
+WEB-100366,SOFIA_FERNANDEZ@CORREO.TEST,Sofía,Fernández Ortiz,698-566-863,Sevilla,2025-03-25T11:30:00,GF-SET-01,Set regalo rutina facial,118.00,
+WEB-100367,sofia_fernandez@correo.test,Sofía,Fernández Ortiz,0034698566863,Sevilla,2025-05-07T17:08:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100368, sofia_fernandez@correo.test,Sofía,Fernández Ortiz,(+34) 698 56 68 63,Sevilla,2025-08-09T09:25:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100369, sofia_fernandez@correo.test,Sofía,Fernández Ortiz,,Sevilla,2025-08-16T09:11:00,GF-SET-01,Set regalo rutina facial,118.00,
+WEB-100370,sofia_fernandez@correo.test,Sofía,Fernández Ortiz,,Sevilla,2025-09-04T14:10:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100371,sofia_fernandez@correo.test,Sofía,Fernández Ortiz,698566863,Sevilla,2026-05-15T14:23:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100372,Sergio.castillo@mail.test,Sergio,Castillo Gutiérrez,,Bilbao,2025-07-19T13:01:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100373,SERGIO.CASTILLO@MAIL.TEST,Sergio,Castillo Gutiérrez,+34 649 661 794,Bilbao,2025-11-06T19:49:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100374,veronica71@example.com,Verónica,Domínguez Garrido,670239839,Sevilla,2025-04-20T13:42:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100375,martinaramos@@correo.test,Martina,Ramos Ramos,0034672666563,Zaragoza,2026-10-13T16:25:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100376,Arodriguez@mail.test,Alba,Rodríguez,613474407,Valladolid,2026-10-06T19:47:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100377,portega@mail.test,Patricia,Ortega,,Pamplona,2026-06-29T13:19:00,MK-LIP-02,Bálsamo labial con color,16.91,opt_in
+WEB-100378,beatriz_medina@example.com,Beatriz,Medina,,Valencia,2023-04-29T10:37:00,MK-LIP-01,Barra de labios mate,16.50,opt_in
+WEB-100379, beatriz_medina@example.com,Beatriz,Medina,,Valencia,2023-05-04T13:19:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100380,Lorena.vidal@buzon.test,Lorena,Vidal Ramírez,,Pamplona,2026-10-21T13:04:00,SK-MOI-02,Crema de noche reparadora 50ml,69.00,opt_in
+WEB-100381,,Ana,Domínguez,634-836-834,Valencia,2023-07-07T19:17:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100382,ana_dominguez@correo.test,Ana,Domínguez,+34634836834,Valencia,2023-11-24T17:05:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100383,olga_blanco@mail.test ,Olga,Blanco,662-742-994,Madrid,2024-07-13T15:50:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,opt_in
+WEB-100384,olga_blanco@mail.test,Olga,Blanco,,Madrid,2024-08-14T18:46:00,BC-HND-01,Crema de manos 75ml,7.22,
+WEB-100385, jorge_calvo@correo.test,Jorge,Calvo Ortiz,688097181,Palma,2023-11-03T18:14:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100386,jorge_calvo@correo.test ,Jorge,Calvo Ortiz,,Palma,2023-12-23T19:12:00,MK-LIP-02,Bálsamo labial con color,19.90,
+WEB-100387,jorge_calvo@correo.test,Jorge,Calvo Ortiz,688 097 181,Palma,2024-07-21T12:38:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100388,,Jorge,Calvo Ortiz,+34688097181,Palma,2026-03-06T13:06:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100389,Marta.prieto@buzon.test,Marta,Prieto,684 588 802,Madrid,2023-02-10T12:26:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100390,marta.prieto@buzon.test,Marta,Prieto,684588802,Madrid,2023-02-20T16:06:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100391,marta.prieto@buzon.test,Marta,Prieto,684-588-802,Madrid,2023-02-22T18:29:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100392,Marta.prieto@buzon.test,Marta,Prieto,684 588 802,Madrid,2023-02-25T14:13:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100393,marta.prieto@buzon.test,Marta,Prieto,+34684588802,Madrid,2023-03-08T14:45:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100394,claudialopez@buzon.test,Claudia,López,,Santander,2023-11-21T20:55:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,59.80,
+WEB-100395,claudialopez@buzon.test ,Claudia,López,(+34) 622 73 71 55,Santander,2024-09-19T10:11:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100396,CLAUDIALOPEZ@BUZON.TEST,Claudia,López,+34 622 737 155,Santander,2025-09-25T11:02:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100397,marcoscalvo@correo.test ,Marcos,Calvo,,Barcelona,2025-02-28T13:46:00,MK-LIP-02,Bálsamo labial con color,19.90,
+WEB-100398,Adrian99@buzon.test,Adrián,García,+34 695 317 189,Santander,2026-03-12T10:21:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100399, irene.nunez37@example.com,Irene,Núñez,0034627153286,Santander,2023-10-24T12:10:00,MK-PAL-01,Paleta de sombras nude,76.00,opt_in
+WEB-100400,rgil@correo.test,Rocío,Gil,676088943,Málaga,2025-06-22T10:11:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,opt_in
+WEB-100401,eva75@correo.test,Eva,Molina,(+34) 688 50 01 63,Barcelona,2025-04-29T17:36:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,opt_in
+WEB-100402,EVA75@CORREO.TEST,Eva,Molina,,Barcelona,2025-09-06T12:38:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,59.80,
+WEB-100403,EVA75@CORREO.TEST,Eva,Molina,688 500 163,Barcelona,2025-10-21T15:30:00,HC-OIL-01,Aceite capilar de argán,18.70,
+WEB-100404,,Eva,Molina,+34 688 500 163,Barcelona,2025-11-17T12:08:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100405, eva75@correo.test,Eva,Molina,688500163,Barcelona,2026-01-03T17:03:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100406,lucia97@mail.test,Lucía,Díaz Ramírez,(+34) 667 60 70 70,Zaragoza,2026-08-11T11:05:00,FR-MST-01,Bruma corporal perfumada,15.90,opt_in
+WEB-100407,acastro@mail.test,Ainhoa,Castro,,Bilbao,2024-02-13T15:32:00,BC-HND-01,Crema de manos 75ml,7.22,
+WEB-100408,acastro@mail.test,Ainhoa,Castro,0034666246504,Bilbao,2024-05-05T09:06:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100409,acastro@mail.test,Ainhoa,Castro,666 246 504,Bilbao,2024-06-11T20:47:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100410,acastro@mail.test,Ainhoa,Castro,+34666246504,Bilbao,2024-06-20T19:39:00,SK-SER-02,"Sérum retinol 0,3% 30ml",84.00,
+WEB-100411,,Ainhoa,Castro,666 246 504,Bilbao,2024-07-31T16:17:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100412,Acastro@mail.test,Ainhoa,Castro,666246504,Bilbao,2024-10-03T11:13:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100413,celia.romero39@correo.test,Celia,Romero,650999476,A Coruña,2026-11-11T09:45:00,MK-LIP-02,Bálsamo labial con color,19.90,
+WEB-100414,,Andrea,Peña,634816924,Málaga,2024-12-24T12:02:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100415,apena@example.com,Andrea,Peña,+34634816924,Málaga,2025-01-02T15:58:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100416, apena@example.com,Andrea,Peña,,Málaga,2025-01-25T18:39:00,SK-SER-02,"Sérum retinol 0,3% 30ml",71.40,
+WEB-100417,Apena@example.com,Andrea,Peña,,Málaga,2025-03-02T16:31:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100418,Sofia.lopez87@mail.test,Sofía,López,0034621422805,Barcelona,2026-09-26T11:56:00,MK-PAL-01,Paleta de sombras nude,32.30,
+WEB-100419,sofia.lopez87@mail.test ,Sofía,López,621422805,Barcelona,2026-10-07T14:00:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100420,sofia.lopez87@mail.test,Sofía,López,621-422-805,Barcelona,2026-11-21T19:30:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100421,TERESA_GALLEGO@CORREO.TEST,Teresa,Gallego,667499408,A Coruña,2026-04-29T16:07:00,HC-MSK-01,Mascarilla capilar nutritiva,35.00,opt_in
+WEB-100422,teresa_gallego@correo.test,Teresa,Gallego,667499408,A Coruña,2026-06-05T14:36:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100423,monica_pena@example.com,Mónica,Peña,604556750,Madrid,2025-11-10T20:30:00,MK-LIP-01,Barra de labios mate,16.50,opt_in
+WEB-100424,Rcastro@example.com,Raúl,Castro,673 418 094,Santander,2023-12-06T11:14:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100425,jcortes@correo.test,Jorge,Cortés Ortiz,+34 693 121 378,Alicante,2026-12-05T09:57:00,MK-CON-01,Corrector alta cobertura,39.00,opt_in
+WEB-100426,JULIA_VAZQUEZ@MAIL.TEST,Julia,Vázquez,,Madrid,2025-03-16T11:49:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,opt_in
+WEB-100427,julia_vazquez@mail.test,Julia,Vázquez,0034630344802,Madrid,2025-06-19T12:37:00,SK-SPF-01,Protector solar facial SPF50 50ml,42.33,
+WEB-100428,Julia_vazquez@mail.test,Julia,Vázquez,630-344-802,Madrid,2025-06-29T13:10:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100429,julia_vazquez@mail.test ,Julia,Vázquez,630 344 802,Madrid,2025-07-18T09:09:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100430,laura.pena32@example.com ,Laura,Peña,631651276,Alicante,2026-10-13T11:48:00,HC-MSK-01,Mascarilla capilar nutritiva,35.00,opt_in
+WEB-100431,lauracalvo@buzon.test,Laura,Calvo,632-057-724,Valladolid,2023-08-29T09:48:00,HC-MSK-01,Mascarilla capilar nutritiva,35.00,opt_in
+WEB-100432,LAURACALVO@BUZON.TEST,Laura,Calvo,632 057 724,Valladolid,2023-11-09T12:22:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100433, lauracalvo@buzon.test,Laura,Calvo,+34 632 057 724,Valladolid,2023-12-12T09:29:00,SK-CLN-02,Agua micelar 400ml,23.00,
+WEB-100434,nerea_pena@mail.test ,Nerea,Peña,,Valladolid,2026-10-08T13:49:00,SK-CLN-02,Agua micelar 400ml,9.78,opt_in
+WEB-100435,Sergio_medina@buzon.test,Sergio,Medina,,Alicante,2024-10-08T16:40:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,opt_in
+WEB-100436,sergio_medina@buzon.test,Sergio,Medina,604798822,Alicante,2025-02-15T20:27:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100437,sergio_medina@buzon.test ,Sergio,Medina,604-798-822,Alicante,2025-09-25T13:46:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100438,Sergio_medina@buzon.test,Sergio,Medina,,Alicante,2025-12-28T13:22:00,FR-EDP-01,Eau de parfum floral 50ml,128.00,
+WEB-100439,sergio_medina@buzon.test ,Sergio,Medina,+34604798822,Alicante,2026-08-22T20:15:00,SK-CLN-01,Gel limpiador suave 200ml,29.90,opt_out
+WEB-100440,Sgutierrez@correo.test,Sara,Gutiérrez,+34 630 882 934,Alicante,2026-08-05T19:24:00,FR-EDT-01,Eau de toilette cítrica 100ml,40.80,
+WEB-100441,sgutierrez@correo.test,Sara,Gutiérrez,630882934,Alicante,2026-12-06T16:15:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100442,Andrea_iglesias@correo.test,Andrea,Iglesias,643-836-508,Granada,2026-08-21T11:40:00,HC-SHP-01,Champú sin sulfatos 250ml,11.81,opt_in
+WEB-100443,andrea_iglesias@correo.test,Andrea,Iglesias,(+34) 643 83 65 08,Granada,2026-09-12T18:43:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100444,andrea_iglesias@correo.test,Andrea,Iglesias,+34643836508,Granada,2026-10-04T20:59:00,HC-OIL-01,Aceite capilar de argán,18.70,
+WEB-100445,andrea_iglesias@correo.test,Andrea,Iglesias,643 836 508,Granada,2026-10-22T14:21:00,SK-CLN-02,Agua micelar 400ml,23.00,
+WEB-100446,andrea_iglesias@correo.test,Andrea,Iglesias,643836508,Granada,2026-10-28T20:28:00,SK-CLN-01,Gel limpiador suave 200ml,12.71,
+WEB-100447, andrea_iglesias@correo.test,Andrea,Iglesias,(+34) 643 83 65 08,Granada,2026-11-08T18:21:00,MK-LIP-01,Barra de labios mate,28.05,
+WEB-100448, beatriz.ruiz30@buzon.test,Beatriz,Ruiz Hernández,640-670-563,Madrid,2026-07-24T16:39:00,MK-CON-01,Corrector alta cobertura,39.00,opt_in
+WEB-100449,beatriz.ruiz30@buzon.test,Beatriz,Ruiz Hernández,+34640670563,Madrid,2026-08-30T18:31:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100450,sofia_ibanez@example.com,Sofía,Ibáñez,,Alicante,2025-03-11T09:57:00,MK-PAL-01,Paleta de sombras nude,38.00,opt_in
+WEB-100451,julia_gil@example.com,Julia,Gil Calvo,+34 684 077 457,Palma,2024-05-04T15:31:00,FR-MST-01,Bruma corporal perfumada,27.03,
+WEB-100452,begona_rodriguez@buzon.test,Begoña,Rodríguez,,Granada,2024-06-07T09:30:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,opt_in
+WEB-100453,BEGONA_RODRIGUEZ@BUZON.TEST,Begoña,Rodríguez,655-476-887,Granada,2024-07-02T10:48:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100454,begona_rodriguez@buzon.test ,Begoña,Rodríguez,0034655476887,Granada,2025-04-02T12:46:00,SK-EYE-01,Contorno de ojos 15ml,55.00,
+WEB-100455,Begona_rodriguez@buzon.test,Begoña,Rodríguez,+34 655 476 887,Granada,2025-06-06T16:23:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100456, begona_rodriguez@buzon.test,Begoña,Rodríguez,655476887,Granada,2026-02-10T15:47:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100457,begona_rodriguez@buzon.test,Begoña,Rodríguez,+34 655 476 887,Granada,2026-09-26T19:26:00,BC-HND-01,Crema de manos 75ml,17.00,
+WEB-100458,jimenanunez@example.com ,Jimena,Núñez Sanz,609356926,Pamplona,2026-03-23T17:34:00,SK-SER-02,"Sérum retinol 0,3% 30ml",84.00,
+WEB-100459,raquelortiz@correo.test ,Raquel,Ortiz,+34667733358,Valladolid,2025-08-22T19:16:00,SK-SER-02,"Sérum retinol 0,3% 30ml",71.40,
+WEB-100460,raquelortiz@correo.test,Raquel,Ortiz,(+34) 667 73 33 58,Valladolid,2026-06-28T16:30:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100461,IVAN_CANO@BUZON.TEST,Iván,Cano López,691258686,Santander,2026-07-18T10:22:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,opt_in
+WEB-100462,luciaruiz@mail.test,Lucía,Ruiz,0034600246541,Murcia,2026-11-28T19:14:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100463,daniel.hernandez51@buzon.test,Daniel,Hernández,0034666536392,A Coruña,2025-08-04T11:53:00,FR-MST-01,Bruma corporal perfumada,31.80,opt_in
+WEB-100464,Aortiz@correo.test,Andrea,Ortiz,658852567,Sevilla,2026-05-15T16:39:00,SK-CLN-01,Gel limpiador suave 200ml,29.90,opt_in
+WEB-100465,AORTIZ@CORREO.TEST,Andrea,Ortiz,658852567,Sevilla,2026-06-06T13:47:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100466, aortiz@correo.test,Andrea,Ortiz,,Sevilla,2026-06-08T11:30:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100467,aortiz@correo.test,Andrea,Ortiz,658-852-567,Sevilla,2026-09-20T13:42:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100468,aortiz@correo.test,Andrea,Ortiz,,Sevilla,2026-10-23T20:36:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100469,martina_morales@mail.test,Martina,Morales Cano,,Santander,2024-12-25T15:47:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100470,julia_gil@mail.test ,Julia,Gil,657-830-809,Valencia,2026-11-21T09:38:00,MK-MSC-01,Máscara de pestañas volumen,37.80,opt_in
+WEB-100471, celia86@mail.test,Celia,Méndez Medina,(+34) 643 28 18 18,A Coruña,2025-04-21T13:32:00,MK-MSC-01,Máscara de pestañas volumen,37.80,opt_in
+WEB-100472,celia86@mail.test,Celia,Méndez Medina,+34 643 281 818,A Coruña,2025-06-13T10:11:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100473, celia86@mail.test,Celia,Méndez Medina,643-281-818,A Coruña,2025-06-14T17:27:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100474,,Celia,Méndez Medina,643-281-818,A Coruña,2025-10-22T18:43:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100475,Celia86@mail.test,Celia,Méndez Medina,+34643281818,A Coruña,2026-06-22T20:22:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100476,celia86@mail.test ,Celia,Méndez Medina,643 281 818,A Coruña,2026-10-25T14:15:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100477,JIMENALEON@CORREO.TEST,Jimena,León,687944870,Murcia,2025-09-12T16:59:00,MK-CON-01,Corrector alta cobertura,19.50,opt_in
+WEB-100478,Jimenaleon@correo.test,Jimena,León,687 944 870,Murcia,2026-02-19T10:37:00,FR-MST-01,Bruma corporal perfumada,15.90,opt_out
+WEB-100479,silvia.navarro@buzon.test,Silvia,Navarro,+34679924057,A Coruña,2023-09-04T17:50:00,MK-MSC-01,Máscara de pestañas volumen,18.90,opt_in
+WEB-100480,silvia.navarro@buzon.test,Silvia,Navarro,(+34) 679 92 40 57,A Coruña,2023-10-14T18:06:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100481, martina_mendez@buzon.test,Martina,Méndez,608749908,Palma,2025-10-22T20:47:00,MK-PAL-01,Paleta de sombras nude,38.00,opt_in
+WEB-100482,martina_mendez@buzon.test,Martina,Méndez,608-749-908,Palma,2026-03-07T11:30:00,SK-CLN-02,Agua micelar 400ml,9.78,
+WEB-100483, ines.serrano@mail.test,Inés,Serrano,0034678877771,Madrid,2026-03-05T16:07:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100484,Ines.serrano@mail.test,Inés,Serrano,678877771,Madrid,2026-05-19T10:19:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100485,Ines.serrano@mail.test,Inés,Serrano,,Madrid,2026-07-15T18:42:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100486,JAVIER.NAVARRO60@EXAMPLE.COM,Javier,Navarro,+34 678 462 122,Palma,2026-10-31T09:44:00,SK-EYE-01,Contorno de ojos 15ml,27.50,opt_in
+WEB-100487, javier.navarro60@example.com,Javier,Navarro,0034678462122,Palma,2026-11-13T16:44:00,MK-LIP-02,Bálsamo labial con color,16.91,
+WEB-100488,JAVIER.NAVARRO60@EXAMPLE.COM,Javier,Navarro,678462122,Palma,2026-11-22T14:52:00,BC-SCR-01,Exfoliante corporal de azúcar,13.60,
+WEB-100489,javier.navarro60@example.com,Javier,Navarro,+34 678 462 122,Palma,2026-11-22T19:15:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100490,javier.navarro60@example.com,Javier,Navarro,678-462-122,Palma,2026-11-24T18:34:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100491,JAVIER.NAVARRO60@EXAMPLE.COM,Javier,Navarro,,Palma,2026-12-06T12:51:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100492,olgalopez@buzon.test,Olga,López,,Murcia,2025-11-20T20:19:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100493,Alba.guerrero@example.com,Alba,Guerrero Pérez,+34629106361,Madrid,2026-08-14T13:22:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,opt_in
+WEB-100494,alba.guerrero@example.com,Alba,Guerrero Pérez,+34629106361,Madrid,2026-08-19T14:34:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100495,ALBA.GUERRERO@EXAMPLE.COM,Alba,Guerrero Pérez,,Madrid,2026-08-23T17:46:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100496,alba.guerrero@example.com,Alba,Guerrero Pérez,629106361,Madrid,2026-09-26T14:54:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100497,alba.guerrero@example.com,Alba,Guerrero Pérez,,Madrid,2026-10-20T11:05:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100498, ivancruz@mail.test,Iván,Cruz,625 047 254,Granada,2024-07-25T15:40:00,SK-MOI-02,Crema de noche reparadora 50ml,69.00,opt_in
+WEB-100499,ivancruz@mail.test,Iván,Cruz,(+34) 625 04 72 54,Granada,2024-10-16T17:05:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100500, oscar.ruiz95@mail.test,Óscar,Ruiz,673980395,Barcelona,2025-01-28T19:02:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100501,monicahernandez@mail.test,Mónica,Hernández,,Alicante,2025-02-12T19:02:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100502,monicahernandez@mail.test,Mónica,Hernández,+34 622 177 671,Alicante,2026-03-31T13:58:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100503,monicahernandez@mail.test,Mónica,Hernández,622177671,Alicante,2026-06-15T12:23:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100504,martina.gallego42@example.com,Martina,Gallego,692-198-144,Pamplona,2026-11-20T18:42:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,opt_in
+WEB-100505,MARTINA.GALLEGO42@EXAMPLE.COM,Martina,Gallego,0034692198144,Pamplona,2026-11-23T10:58:00,SK-CLN-01,Gel limpiador suave 200ml,29.90,
+WEB-100506,martina.gallego42@example.com,Martina,Gallego,,Pamplona,2026-11-30T18:25:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100507,valeria.torres@example.com ,Valeria,Torres Iglesias,0034642535152,Sevilla,2025-02-17T12:46:00,HC-SHP-01,Champú sin sulfatos 250ml,11.81,opt_in
+WEB-100508,valeria.torres@example.com,Valeria,Torres Iglesias,,Sevilla,2025-06-29T15:09:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100509, valeria.torres@example.com,Valeria,Torres Iglesias,642535152,Sevilla,2025-12-15T14:43:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100510,,Valeria,Torres Iglesias,0034642535152,Sevilla,2025-12-18T10:50:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100511,Valeria.torres@example.com,Valeria,Torres Iglesias,+34642535152,Sevilla,2026-11-05T13:43:00,HC-SHP-01,Champú sin sulfatos 250ml,11.81,
+WEB-100512,valeria.torres@example.com,Valeria,Torres Iglesias,642 535 152,Sevilla,2026-11-05T10:28:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100513,MSUAREZ@CORREO.TEST,Marta,Suárez,,Sevilla,2025-02-15T20:11:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100514,msuarez@correo.test ,Marta,Suárez,0034610070489,Sevilla,2025-04-27T13:56:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100515,msuarez@correo.test ,Marta,Suárez,+34 610 070 489,Sevilla,2025-10-05T16:32:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100516,MSUAREZ@CORREO.TEST,Marta,Suárez,610070489,Sevilla,2026-05-27T19:09:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100517,msuarez@correo.test ,Marta,Suárez,+34610070489,Sevilla,2026-12-06T18:44:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100518,msuarez@correo.test ,Marta,Suárez,610-070-489,Sevilla,2026-12-07T17:10:00,MK-PAL-01,Paleta de sombras nude,76.00,
+WEB-100519, oscar.gallego27@correo.test,Óscar,Gallego,+34 621 910 732,Alicante,2024-01-11T15:50:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100520,oscar.gallego27@correo.test,Óscar,Gallego,,Alicante,2026-01-22T09:07:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100521,OSCAR.GALLEGO27@CORREO.TEST,Óscar,Gallego,,Alicante,2026-09-21T15:13:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100522,Olga.ramos97@example.com,Olga,Ramos,(+34) 642 40 87 07,Bilbao,2024-04-01T18:14:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100523,carmen.perez@mail.test ,Carmen,Pérez,646644855,Sevilla,2025-04-14T13:56:00,SK-EYE-01,Contorno de ojos 15ml,23.38,opt_in
+WEB-100524,carmen.perez@mail.test,Carmen,Pérez,646-644-855,Sevilla,2025-04-19T17:38:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100525,carmen.perez@mail.test,Carmen,Pérez,(+34) 646 64 48 55,Sevilla,2025-05-16T11:41:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100526, carmen.perez@mail.test,Carmen,Pérez,+34 646 644 855,Sevilla,2025-06-10T12:51:00,MK-PAL-01,Paleta de sombras nude,32.30,
+WEB-100527,CARMEN.PEREZ@MAIL.TEST,Carmen,Pérez,646644855,Sevilla,2025-09-20T19:44:00,FR-MST-01,Bruma corporal perfumada,13.52,opt_out
+WEB-100528,Ruben99@example.com,Rubén,Rodríguez,634 077 231,Bilbao,2025-12-07T17:52:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100529,ruben99@example.com,Rubén,Rodríguez,634077231,Bilbao,2025-12-09T14:46:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100530,ruben99@example.com,Rubén,Rodríguez,(+34) 634 07 72 31,Bilbao,2026-03-07T09:43:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100531,ruben99@example.com,Rubén,Rodríguez,,Bilbao,2026-06-24T15:07:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100532,Jnavarro@correo.test,Jimena,Navarro,690-624-013,Palma,2023-04-24T09:49:00,MK-MSC-01,Máscara de pestañas volumen,32.13,
+WEB-100533, jnavarro@correo.test,Jimena,Navarro,+34690624013,Palma,2024-02-16T14:03:00,SK-SER-01,Sérum vitamina C 30ml,78.00,
+WEB-100534,jnavarro@correo.test,Jimena,Navarro,690 624 013,Palma,2025-01-21T19:19:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100535,jnavarro@correo.test,Jimena,Navarro,690-624-013,Palma,2025-09-06T19:30:00,FR-EDP-01,Eau de parfum floral 50ml,128.00,
+WEB-100536,jnavarro@correo.test ,Jimena,Navarro,,Palma,2025-10-05T16:59:00,MK-LIP-01,Barra de labios mate,14.03,
+WEB-100537,jnavarro@correo.test,Jimena,Navarro,690 624 013,Palma,2026-10-15T19:46:00,FR-EDT-01,Eau de toilette cítrica 100ml,96.00,
+WEB-100538,silvia.pena@buzon.test,Silvia,Peña,+34659491527,Zaragoza,2026-02-06T14:06:00,BC-LOT-01,Loción corporal hidratante 400ml,25.90,
+WEB-100539,silvia.pena@buzon.test ,Silvia,Peña,659491527,Zaragoza,2026-06-14T20:43:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100540,BEATRIZRUIZ@BUZON.TEST,Beatriz,Ruiz,+34688133192,Bilbao,2023-10-17T19:49:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100541,beatrizruiz@buzon.test,Beatriz,Ruiz,+34688133192,Bilbao,2024-01-04T11:15:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100542,beatrizruiz@buzon.test,Beatriz,Ruiz,688 133 192,Bilbao,2024-05-21T19:13:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100543,beatrizruiz@buzon.test,Beatriz,Ruiz,0034688133192,Bilbao,2025-07-11T19:27:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100544,BEATRIZRUIZ@BUZON.TEST,Beatriz,Ruiz,688-133-192,Bilbao,2025-07-16T20:01:00,HC-OIL-01,Aceite capilar de argán,44.00,
+WEB-100545,rcabrera@correo.test,Raúl,Cabrera,667729442,Barcelona,2024-10-02T11:08:00,SK-SPF-01,Protector solar facial SPF50 50ml,49.80,opt_in
+WEB-100546, aperez@correo.test,Álvaro,Pérez Serrano,684-113-257,Murcia,2026-05-26T15:16:00,MK-CON-01,Corrector alta cobertura,19.50,opt_in
+WEB-100547,AINHOALEON@EXAMPLE.COM,Ainhoa,León Garrido,+34658516958,Barcelona,2026-11-04T14:03:00,MK-LIP-02,Bálsamo labial con color,8.46,opt_in
+WEB-100548, ainhoaleon@example.com,Ainhoa,León Garrido,658516958,Barcelona,2026-11-25T10:17:00,HC-OIL-01,Aceite capilar de argán,18.70,opt_out
+WEB-100549,Pilar_blanco@mail.test,Pilar,Blanco Castro,677902557,A Coruña,2026-06-27T20:54:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100550,pilar_blanco@mail.test,Pilar,Blanco Castro,677902557,A Coruña,2026-08-14T19:53:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100551,elena_garrido@example.com,Elena,Garrido,656627987,Málaga,2025-08-22T11:20:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100552,elena_garrido@example.com ,Elena,Garrido,+34656627987,Málaga,2026-01-19T19:45:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100553,elena_garrido@example.com ,Elena,Garrido,(+34) 656 62 79 87,Málaga,2026-01-20T09:41:00,BC-SCR-01,Exfoliante corporal de azúcar,32.00,
+WEB-100554,elena_garrido@example.com ,Elena,Garrido,+34656627987,Málaga,2026-07-30T15:00:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100555,silvia.nunez@correo.test,Silvia,Núñez,+34607076681,Santander,2023-12-31T20:38:00,SK-CLN-02,Agua micelar 400ml,11.50,opt_in
+WEB-100556,silvia.nunez@correo.test,Silvia,Núñez,(+34) 607 07 66 81,Santander,2024-09-08T17:14:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100557,silvia.nunez@correo.test,Silvia,Núñez,,Santander,2024-09-20T16:38:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100558, silvia.nunez@correo.test,Silvia,Núñez,607076681,Santander,2025-02-03T19:22:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100559, silvia.nunez@correo.test,Silvia,Núñez,607 076 681,Santander,2025-05-28T17:11:00,SK-SER-02,"Sérum retinol 0,3% 30ml",35.70,
+WEB-100560,silvia.nunez@correo.test,Silvia,Núñez,607 076 681,Santander,2026-05-05T19:01:00,SK-SER-02,"Sérum retinol 0,3% 30ml",84.00,
+WEB-100561,cmoreno@example.com ,Celia,Moreno,653-517-315,Alicante,2025-11-30T15:52:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100562, cmoreno@example.com,Celia,Moreno,,Alicante,2026-04-09T11:52:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100563, cmoreno@example.com,Celia,Moreno,653517315,Alicante,2026-04-16T09:58:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100564, cmoreno@example.com,Celia,Moreno,,Alicante,2026-06-16T17:22:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100565,cmoreno@example.com,Celia,Moreno,653517315,Alicante,2026-09-14T17:41:00,MK-PAL-01,Paleta de sombras nude,32.30,
+WEB-100566,PABLO.BLANCO29@MAIL.TEST,Pablo,Blanco,0034619762133,Málaga,2025-05-01T14:34:00,SK-CLN-02,Agua micelar 400ml,9.78,opt_in
+WEB-100567,pablo.blanco29@mail.test ,Pablo,Blanco,619762133,Málaga,2026-07-15T10:22:00,HC-MSK-01,Mascarilla capilar nutritiva,14.88,
+WEB-100568,pablo.blanco29@mail.test,Pablo,Blanco,+34 619 762 133,Málaga,2026-07-25T19:27:00,SK-MOI-02,Crema de noche reparadora 50ml,69.00,
+WEB-100569,pablo.blanco29@mail.test,Pablo,Blanco,+34 619 762 133,Málaga,2026-09-04T18:01:00,MK-LIP-01,Barra de labios mate,33.00,
+WEB-100570,pablo.blanco29@mail,Pablo,Blanco,(+34) 619 76 21 33,Málaga,2026-10-23T13:59:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100571,JIMENA_MARIN@BUZON.TEST,Jimena,Marín,668557397,Málaga,2024-03-24T10:39:00,MK-FDT-01,Base de maquillaje fluida,32.00,opt_in
+WEB-100572,marta72@mail.test,Marta,Cruz García,,Barcelona,2025-01-04T20:46:00,SK-MOI-02,Crema de noche reparadora 50ml,29.32,opt_in
+WEB-100573,eortega@mail.test ,Elena,Ortega,,Palma,2024-12-10T15:56:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,opt_in
+WEB-100574,ANA_MOLINA@EXAMPLE.COM,Ana,Molina,,Palma,2025-12-23T13:21:00,MK-LIP-01,Barra de labios mate,16.50,opt_in
+WEB-100575, beatriz_medina@mail.test,Beatriz,Medina,,Barcelona,2025-04-24T11:31:00,FR-MST-01,Bruma corporal perfumada,15.90,opt_in
+WEB-100576, marta.perez@buzon.test,Marta,Pérez Marín,696 910 737,Bilbao,2024-05-26T09:24:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,opt_in
+WEB-100577,,Marta,Pérez Marín,696 910 737,Bilbao,2025-02-18T11:23:00,SK-CLN-01,Gel limpiador suave 200ml,12.71,
+WEB-100578,marta.perez@buzon.test ,Marta,Pérez Marín,696910737,Bilbao,2025-05-23T13:27:00,SK-CLN-02,Agua micelar 400ml,11.50,
+WEB-100579,MARTA.PEREZ@BUZON.TEST,Marta,Pérez Marín,696 910 737,Bilbao,2026-04-21T20:29:00,MK-FDT-01,Base de maquillaje fluida,54.40,opt_out
+WEB-100580,Valeria.cano72@correo.test,Valeria,Cano,626905907,Sevilla,2024-08-29T12:54:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100581,cgonzalez@example.com,Celia,González,(+34) 654 25 89 93,Barcelona,2026-06-22T16:17:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100582,Cgonzalez@example.com,Celia,González,,Barcelona,2026-08-14T12:30:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100583,cgonzalez@example.com,Celia,González,654-258-993,Barcelona,2026-09-03T11:02:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100584,Cgonzalez@example.com,Celia,González,+34 654 258 993,Barcelona,2026-10-18T16:04:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100585,cgonzalez@example.com,Celia,González,,Barcelona,2026-10-25T16:22:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100586,cgonzalez@example.com ,Celia,González,(+34) 654 25 89 93,Barcelona,2026-12-07T13:47:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,
+WEB-100587,adrian89@correo.test,Adrián,Guerrero,+34636584887,Santander,2025-10-04T13:07:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,opt_in
+WEB-100588,adrian89@correo.test,Adrián,Guerrero,,Santander,2025-10-22T18:49:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100589,adrian89@correo.test,Adrián,Guerrero,,Santander,2026-02-04T10:26:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100590,adrian89@correo.test,Adrián,Guerrero,+34 636 584 887,Santander,2026-02-21T17:48:00,SK-EYE-01,Contorno de ojos 15ml,55.00,
+WEB-100591,adrian89@correo.test,Adrián,Guerrero,(+34) 636 58 48 87,Santander,2026-05-25T13:59:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100592,adrian89@correo.test,Adrián,Guerrero,,Santander,2026-06-30T13:48:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,
+WEB-100593,TSANTOS@CORREO.TEST,Teresa,Santos,+34639855731,Alicante,2025-03-10T17:37:00,SK-EYE-01,Contorno de ojos 15ml,27.50,opt_in
+WEB-100594,TSANTOS@CORREO.TEST,Teresa,Santos,+34639855731,Alicante,2025-04-27T09:44:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100595,tsantos@correo.test,Teresa,Santos,+34 639 855 731,Alicante,2025-08-12T10:31:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100596,tsantos@correo.test ,Teresa,Santos,+34 639 855 731,Alicante,2025-10-18T09:07:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100597,TSANTOS@CORREO.TEST,Teresa,Santos,(+34) 639 85 57 31,Alicante,2026-02-08T20:44:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100598,Marta85@example.com,Marta,Méndez Cruz,614083926,Valencia,2025-01-29T17:18:00,MK-LIP-02,Bálsamo labial con color,19.90,
+WEB-100599,marta85@example.com,Marta,Méndez Cruz,0034614083926,Valencia,2026-10-26T19:17:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100600, marta85@example.com,Marta,Méndez Cruz,,Valencia,2026-11-02T11:37:00,MK-PAL-01,Paleta de sombras nude,76.00,
+WEB-100601,marta85@example.com,Marta,Méndez Cruz,0034614083926,Valencia,2026-12-09T18:34:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100602,ivan_hernandez@buzon.test,Iván,Hernández,(+34) 611 18 44 48,Málaga,2024-04-04T15:09:00,BC-SCR-01,Exfoliante corporal de azúcar,32.00,
+WEB-100603,nruiz@example.com ,Nuria,Ruiz Díaz,645-496-804,Zaragoza,2025-04-27T15:03:00,MK-CON-01,Corrector alta cobertura,16.57,
+WEB-100604, laura.iglesias@buzon.test,Laura,Iglesias,,Madrid,2025-08-24T17:04:00,SK-SER-01,Sérum vitamina C 30ml,39.00,opt_in
+WEB-100605,monicacastillo@correo.test ,Mónica,Castillo,(+34) 628 81 92 38,Bilbao,2024-05-12T10:49:00,HC-OIL-01,Aceite capilar de argán,22.00,opt_in
+WEB-100606,monicacastillo@correo.test,Mónica,Castillo,+34 628 819 238,Bilbao,2024-06-10T20:01:00,MK-PAL-01,Paleta de sombras nude,64.60,
+WEB-100607,Monicacastillo@correo.test,Mónica,Castillo,,Bilbao,2024-08-24T10:02:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100608,monicacastillo@correo.test ,Mónica,Castillo,+34 628 819 238,Bilbao,2025-05-29T13:05:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100609, monicacastillo@correo.test,Mónica,Castillo,0034628819238,Bilbao,2026-03-19T13:06:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100610,monicacastillo@correo.test,Mónica,Castillo,,Bilbao,2026-10-21T13:23:00,MK-LIP-01,Barra de labios mate,14.03,
+WEB-100611,marta.dominguez71@correo.test,Marta,Domínguez Ortega,(+34) 647 30 69 79,Granada,2025-11-23T13:53:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100612,marta.dominguez71@correo.test,Marta,Domínguez Ortega,647-306-979,Granada,2025-11-26T10:46:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100613, marta.dominguez71@correo.test,Marta,Domínguez Ortega,647-306-979,Granada,2026-02-17T13:37:00,FR-EDP-01,Eau de parfum floral 50ml,54.40,
+WEB-100614,marta.dominguez71@correo.test,Marta,Domínguez Ortega,647 306 979,Granada,2026-11-10T17:16:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100615,Ivan_dominguez@mail.test,Iván,Domínguez,,Barcelona,2026-09-23T10:09:00,SK-CLN-01,Gel limpiador suave 200ml,12.71,opt_in
+WEB-100616,AITANA.HERNANDEZ@BUZON.TEST,Aitana,Hernández Gutiérrez,0034617513110,Sevilla,2026-11-01T11:54:00,GF-SET-01,Set regalo rutina facial,59.00,opt_in
+WEB-100617,aitana.hernandez@buzon.test ,Aitana,Hernández Gutiérrez,617513110,Sevilla,2026-11-24T11:10:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100618,hugo.ramos36@buzon.test,Hugo,Ramos,679374960,Zaragoza,2026-07-05T19:30:00,BC-LOT-01,Loción corporal hidratante 400ml,22.01,opt_in
+WEB-100619, vortiz@example.com,Verónica,Ortiz Ortega,,Madrid,2024-06-29T15:50:00,HC-OIL-01,Aceite capilar de argán,22.00,opt_in
+WEB-100620,erubio@correo.test,Eva,Rubio,606-989-609,Granada,2024-06-06T09:32:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,opt_in
+WEB-100621,Erubio@correo.test,Eva,Rubio,0034606989609,Granada,2025-06-26T19:12:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100622, erubio@correo.test,Eva,Rubio,,Granada,2026-09-21T16:27:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100623,ERUBIO@CORREO.TEST,Eva,Rubio,,Granada,2026-11-18T12:30:00,FR-EDP-01,Eau de parfum floral 50ml,128.00,
+WEB-100624,PABLO.CANO79@CORREO.TEST,Pablo,Cano Cabrera,,Valencia,2026-03-03T14:45:00,SK-CLN-01,Gel limpiador suave 200ml,25.41,opt_in
+WEB-100625,pablo.cano79@correo,Pablo,Cano Cabrera,680 367 720,Valencia,2026-04-14T13:51:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100626,pablo.cano79@correo.test,Pablo,Cano Cabrera,680 367 720,Valencia,2026-11-05T11:10:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,25.41,
+WEB-100627,lgonzalez@correo.test,Lorena,González Fernández,,Santander,2023-12-26T11:03:00,BC-SCR-01,Exfoliante corporal de azúcar,13.60,opt_in
+WEB-100628,lgonzalez@correo.test ,Lorena,González Fernández,0034628597704,Santander,2024-06-11T13:05:00,MK-CON-01,Corrector alta cobertura,16.57,
+WEB-100629,lgonzalez@correo.test,Lorena,González Fernández,628597704,Santander,2024-07-30T17:10:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100630,lgonzalez@correo.test,Lorena,González Fernández,,Santander,2025-03-28T09:09:00,BC-HND-01,Crema de manos 75ml,8.50,opt_out
+WEB-100631,jimenalozano@correo.test,Jimena,Lozano,678036168,Valencia,2025-01-20T18:13:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,opt_in
+WEB-100632,jimenalozano@correo.test,Jimena,Lozano,678 036 168,Valencia,2025-05-08T09:41:00,SK-SER-02,"Sérum retinol 0,3% 30ml",84.00,
+WEB-100633,jimenalozano@correo.test ,Jimena,Lozano,,Valencia,2026-05-13T11:53:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100634,JIMENALOZANO@CORREO.TEST,Jimena,Lozano,678036168,Valencia,2026-07-23T12:33:00,SK-SPF-01,Protector solar facial SPF50 50ml,49.80,
+WEB-100635,,Jimena,Lozano,(+34) 678 03 61 68,Valencia,2026-11-12T11:03:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100636,celia.martinez51@example.com,Celia,Martínez,,Valencia,2025-04-29T16:31:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,opt_in
+WEB-100637,Celia.martinez51@example.com,Celia,Martínez,,Valencia,2025-05-15T20:59:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100638,paula.dominguez74@correo.test ,Paula,Domínguez Molina,,Santander,2025-01-12T16:08:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100639,Rocioperez@correo.test,Rocío,Pérez Delgado,(+34) 616 05 11 72,Valencia,2024-01-08T12:21:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,opt_in
+WEB-100640,rocioperez@correo.test ,Rocío,Pérez Delgado,616051172,Valencia,2024-06-11T16:03:00,FR-EDP-01,Eau de parfum floral 50ml,54.40,
+WEB-100641,rocioperez@correo.test,Rocío,Pérez Delgado,,Valencia,2024-12-06T13:51:00,HC-SHP-01,Champú sin sulfatos 250ml,27.80,
+WEB-100642,rocioperez@correo.test,Rocío,Pérez Delgado,616-051-172,Valencia,2026-04-09T15:47:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100643,rocioperez@correo.test ,Rocío,Pérez Delgado,616051172,Valencia,2026-07-18T11:59:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100644,Rocioperez@correo.test,Rocío,Pérez Delgado,616-051-172,Valencia,2026-07-31T12:11:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100645,Pilar.perez@buzon.test,Pilar,Pérez Alonso,,Málaga,2024-09-16T09:59:00,SK-SPF-01,Protector solar facial SPF50 50ml,21.16,
+WEB-100646,pilar.perez@buzon.test ,Pilar,Pérez Alonso,683111438,Málaga,2026-02-02T18:53:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100647,andrea.gonzalez@mail.test ,Andrea,González Méndez,606574383,Murcia,2023-11-21T20:53:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,
+WEB-100648,andrea.gonzalez@mail.test,Andrea,González Méndez,606-574-383,Murcia,2023-12-14T19:59:00,SK-CLN-02,Agua micelar 400ml,19.55,
+WEB-100649,rtorres@correo.test,Raquel,Torres,(+34) 660 61 64 19,Alicante,2026-06-25T11:34:00,MK-LIP-02,Bálsamo labial con color,19.90,
+WEB-100650,rtorres@correo.test,Raquel,Torres,660-616-419,Alicante,2026-08-03T18:53:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100651,Rtorres@correo.test,Raquel,Torres,0034660616419,Alicante,2026-09-12T09:43:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100652, elena_fernandez@correo.test,Elena,Fernández Álvarez,,Madrid,2025-07-09T12:01:00,MK-MSC-01,Máscara de pestañas volumen,16.06,
+WEB-100653,elena_fernandez@correo.test,Elena,Fernández Álvarez,644945683,Madrid,2025-09-03T12:40:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100654, elena_fernandez@correo.test,Elena,Fernández Álvarez,+34644945683,Madrid,2026-01-09T17:46:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100655, elena_fernandez@correo.test,Elena,Fernández Álvarez,644945683,Madrid,2026-01-24T14:12:00,BC-HND-01,Crema de manos 75ml,17.00,
+WEB-100656,elena_fernandez@correo.test,Elena,Fernández Álvarez,+34644945683,Madrid,2026-03-04T09:50:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100657,pilarlopez@example.com,Pilar,López Marín,663402093,Valencia,2026-02-11T17:34:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100658,pilarlopez@example.com,Pilar,López Marín,663402093,Valencia,2026-04-13T16:39:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100659, pilarlopez@example.com,Pilar,López Marín,,Valencia,2026-04-27T13:33:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100660,pilarlopez@example.com,Pilar,López Marín,,Valencia,2026-05-20T11:44:00,MK-PAL-01,Paleta de sombras nude,76.00,
+WEB-100661,PILARLOPEZ@EXAMPLE.COM,Pilar,López Marín,663402093,Valencia,2026-06-10T19:11:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100662, pilarlopez@example.com,Pilar,López Marín,,Valencia,2026-09-24T20:30:00,MK-PAL-01,Paleta de sombras nude,32.30,
+WEB-100663,javier99@mail.test,Javier,Gil,639329068,Valencia,2025-07-07T17:17:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100664,aitana.calvo@example.com ,Aitana,Calvo,,Murcia,2026-09-20T16:42:00,GF-SET-01,Set regalo rutina facial,59.00,opt_in
+WEB-100665,aitana.calvo@example.com,Aitana,Calvo,+34698625227,Murcia,2026-09-22T11:39:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100666,Aitana.calvo@example.com,Aitana,Calvo,,Murcia,2026-11-15T16:00:00,GF-SET-01,Set regalo rutina facial,59.00,
+WEB-100667, aitana.calvo@example.com,Aitana,Calvo,698-625-227,Murcia,2026-11-18T13:42:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100668,,Hugo,Moreno,+34 630 839 081,Murcia,2026-04-06T18:40:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100669,hugo.moreno48@example.com,Hugo,Moreno,+34 630 839 081,Murcia,2026-06-24T20:28:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100670,alozano@correo.test,Andrea,Lozano Castro,+34664098002,Madrid,2025-05-12T11:16:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100671,martinamoreno+glow@mail.test,Martina,Moreno,+34 656 992 827,Madrid,2024-10-19T18:40:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,opt_in
+WEB-100672,martinamoreno+glow@mail.test,Martina,Moreno,0034656992827,Madrid,2024-11-17T10:29:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100673,irenemolina+glow@mail.test,Irene,Molina,+34 613 929 126,Madrid,2026-05-16T19:24:00,SK-SER-01,Sérum vitamina C 30ml,78.00,opt_in
+WEB-100674,irenemolina+glow@mail.test,Irene,Molina,613929126,Madrid,2026-10-11T17:49:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100675,Noelia95@example.com,Noelia,Jiménez,625-234-047,Getafe,2023-11-19T20:10:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,opt_in
+WEB-100676, noelia95@example.com,Noelia,Jiménez,,Getafe,2024-01-19T11:46:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100677,noelia95@example.com ,Noelia,Jiménez,+34 625 234 047,Getafe,2024-05-25T14:37:00,BC-LOT-01,Loción corporal hidratante 400ml,25.90,
+WEB-100678, cmolina@correo.test,Celia,Molina,0034633261523,Getafe,2025-03-31T13:40:00,SK-EYE-01,Contorno de ojos 15ml,27.50,opt_in
+WEB-100679,,Sara,Méndez,646 148 185,Getafe,2023-07-16T18:55:00,SK-SER-02,"Sérum retinol 0,3% 30ml",35.70,
+WEB-100680,sara72@mail.test,Sara,Méndez,+34646148185,Getafe,2023-08-19T14:17:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100681,sara72@mail.test,Sara,Méndez,+34 646 148 185,Getafe,2024-05-29T09:45:00,FR-EDT-01,Eau de toilette cítrica 100ml,81.60,
+WEB-100682,pendiente,Sara,Méndez,,Getafe,2026-07-10T19:24:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100683,luciamarin@correo.test,Lucía,Marín Alonso,+34 650 958 716,Madrid,2026-06-19T10:20:00,SK-SER-01,Sérum vitamina C 30ml,39.00,opt_in
+WEB-100684,luciamarin@correo.test,Lucía,Marín Alonso,650-958-716,Madrid,2026-06-26T12:02:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100685,aramos+glow@buzon.test,Ainhoa,Ramos Gallego,,Madrid,2026-01-27T19:36:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100686,aramos+glow@buzon.test,Ainhoa,Ramos Gallego,698-317-223,Madrid,2026-09-28T18:43:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100687,aramos+glow@buzon.test,Ainhoa,Ramos Gallego,698317223,Madrid,2026-10-12T14:47:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100688,aramos+glow@buzon.test,Ainhoa,Ramos Gallego,+34 698 317 223,Madrid,2026-11-11T09:45:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,25.41,
+WEB-100689,irene95@buzon.test,Irene,Álvarez Calvo,658811572,Madrid,2026-10-08T18:32:00,HC-OIL-01,Aceite capilar de argán,22.00,opt_in
+WEB-100690, irene95@buzon.test,Irene,Álvarez Calvo,658 811 572,Madrid,2026-11-15T12:13:00,FR-MST-01,Bruma corporal perfumada,31.80,
+WEB-100691,,Ainhoa,López Martínez,0034681073621,Getafe,2024-06-08T10:28:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100692, ainhoa.lopez@example.com,Ainhoa,López Martínez,(+34) 681 07 36 21,Getafe,2025-03-03T15:24:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100693,Ainhoa.lopez@example.com,Ainhoa,López Martínez,,Getafe,2025-05-14T17:06:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100694,ainhoa.lopez@example.com,Ainhoa,López Martínez,+34681073621,Getafe,2025-11-30T17:11:00,FR-MST-01,Bruma corporal perfumada,13.52,
+WEB-100695,pilar.perez91@example.com,Pilar,Pérez,+34 676 753 788,Madrid,2026-07-06T15:40:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,opt_in
+WEB-100696,pilar.perez91@example.com,Pilar,Pérez,,Madrid,2026-08-29T17:42:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100697,valeria95@mail.test ,Valeria,Sanz Suárez,,Madrid,2025-09-09T13:24:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,opt_in
+WEB-100698,valeria95@mail.test,Valeria,Sanz Suárez,,Madrid,2026-03-26T16:51:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100699,valeria95@mail.test,Valeria,Sanz Suárez,0034619983518,Madrid,2026-06-21T17:25:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100700,marta_delgado@example.com,Marta,Delgado,,Madrid,2024-07-11T16:29:00,SK-SPF-01,Protector solar facial SPF50 50ml,21.16,
+WEB-100701,marta_delgado@example.com,Marta,Delgado,+34678700503,Madrid,2024-12-19T11:09:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100702,marta_delgado@example.com,Marta,Delgado,(+34) 678 70 05 03,Madrid,2025-07-05T18:10:00,SK-SER-01,Sérum vitamina C 30ml,78.00,
+WEB-100703,ainhoavazquez+glow@correo.test,Ainhoa,Vázquez,0034646905550,Madrid,2025-07-02T19:50:00,FR-EDP-01,Eau de parfum floral 50ml,128.00,opt_in
+WEB-100704,ainhoavazquez+glow@correo.test,Ainhoa,Vázquez,0034646905550,Madrid,2026-05-27T13:05:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100705,marcosgarcia@buzon.test,Marcos,García,+34 615 336 027,Pozuelo de Alarcón,2025-12-29T12:51:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100706, marcosgarcia@buzon.test,Marcos,García,615 336 027,Pozuelo de Alarcón,2026-01-09T15:51:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100707,marcosgarcia@buzon.test ,Marcos,García,,Pozuelo de Alarcón,2026-05-21T14:08:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100708,MARCOSGARCIA@BUZON.TEST,Marcos,García,+34 615 336 027,Pozuelo de Alarcón,2026-11-05T12:10:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100709,ccano@example.com ,Carmen,Cano Delgado,+34607567257,Pozuelo de Alarcón,2026-01-20T13:36:00,BC-HND-01,Crema de manos 75ml,8.50,opt_in
+WEB-100710, ccano@example.com,Carmen,Cano Delgado,607567257,Pozuelo de Alarcón,2026-01-27T13:30:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100711,ccano@example.com,Carmen,Cano Delgado,0034607567257,Pozuelo de Alarcón,2026-09-26T14:07:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100712,lfernandez@example.com ,Leire,Fernández Ortiz,0034689600362,Madrid,2026-07-29T18:37:00,MK-FDT-01,Base de maquillaje fluida,32.00,opt_in
+WEB-100713,lfernandez@example.com,Leire,Fernández Ortiz,689600362,Madrid,2026-08-13T16:25:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100714,irene.alvarez@example.com,Irene,Álvarez,+34 618 133 758,Leganés,2025-08-25T15:45:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,opt_in
+WEB-100715,irene.alvarez@example.com,Irene,Álvarez,,Leganés,2025-09-04T16:38:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,
+WEB-100716,Javierlopez@buzon.test,Javier,López,619159785,Madrid,2025-11-08T20:14:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,25.41,opt_in
+WEB-100717,javierlopez@buzon.test,Javier,López,619-159-785,Madrid,2025-12-24T16:12:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100718,javierlopez@buzon.test,Javier,López,+34 619 159 785,Madrid,2026-01-16T11:46:00,FR-MST-01,Bruma corporal perfumada,13.52,
+WEB-100719,Javierlopez@buzon.test,Javier,López,0034619159785,Madrid,2026-08-02T15:50:00,FR-EDT-01,Eau de toilette cítrica 100ml,40.80,
+WEB-100720, leire.ibanez73@correo.test,Leire,Ibáñez Iglesias,,Getafe,2025-05-08T12:49:00,FR-MST-01,Bruma corporal perfumada,31.80,
+WEB-100721,LEIRE.IBANEZ73@CORREO.TEST,Leire,Ibáñez Iglesias,637-380-442,Getafe,2026-03-03T17:08:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100722,leire.ibanez73@correo.test,Leire,Ibáñez Iglesias,637 380 442,Getafe,2026-11-27T12:29:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100723,Ines_garrido@example.com,Inés,Garrido,0034634382855,Madrid,2024-09-30T17:07:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100724,ines_garrido@example.com,Inés,Garrido,,Madrid,2025-01-20T09:29:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100725,ines.marin66@correo.test,Inés,Marín,,Alcobendas,2026-02-23T13:16:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,opt_in
+WEB-100726,Ciglesias@buzon.test,Celia,Iglesias,0034609005695,Pozuelo de Alarcón,2026-08-16T16:18:00,MK-CON-01,Corrector alta cobertura,19.50,opt_in
+WEB-100727,ciglesias@buzon.test,Celia,Iglesias,0034609005695,Pozuelo de Alarcón,2026-09-23T09:27:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100728,nuria.torres14@buzon.test,Nuria,Torres Medina,620 065 259,Madrid,2025-07-26T10:07:00,SK-CLN-02,Agua micelar 400ml,23.00,opt_in
+WEB-100729,nuria.torres14@buzon.test,Nuria,Torres Medina,+34620065259,Madrid,2025-08-10T10:34:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100730,nuria.torres14@buzon.test,Nuria,Torres Medina,0034620065259,Madrid,2025-10-08T18:24:00,SK-MOI-02,Crema de noche reparadora 50ml,34.50,
+WEB-100731,NURIA.TORRES14@BUZON.TEST,Nuria,Torres Medina,620065259,Madrid,2025-10-26T14:49:00,SK-MOI-02,Crema de noche reparadora 50ml,69.00,
+WEB-100732,Salvarez@buzon.test,Sara,Álvarez Muñoz,,Leganés,2024-03-25T11:23:00,MK-LIP-02,Bálsamo labial con color,9.95,opt_in
+WEB-100733,salvarez@buzon.test ,Sara,Álvarez Muñoz,614120567,Leganés,2024-06-18T12:39:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100734,lblanco@example.com,Lorena,Blanco Moreno,664373255,Madrid,2026-05-30T18:56:00,GF-SET-01,Set regalo rutina facial,59.00,opt_in
+WEB-100735, begona_gutierrez@buzon.test,Begoña,Gutiérrez Sánchez,,Madrid,2026-12-01T12:58:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100736, beatriz_martinez@example.com,Beatriz,Martínez Santos,608266631,Madrid,2025-01-24T16:55:00,MK-CON-01,Corrector alta cobertura,39.00,
+WEB-100737,beatriz_martinez@example.com,Beatriz,Martínez Santos,0034608266631,Madrid,2025-05-25T14:26:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100738,mgallego@buzon.test,Marta,Gallego,(+34) 665 19 16 32,Alcobendas,2026-04-25T16:08:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,opt_in
+WEB-100739, mgallego@buzon.test,Marta,Gallego,,Alcobendas,2026-07-13T17:32:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100740,valeria_dominguez@buzon.test,Valeria,Domínguez Ramírez,626-093-203,Pozuelo de Alarcón,2023-09-26T13:23:00,BC-SCR-01,Exfoliante corporal de azúcar,13.60,
+WEB-100741,Valeria_dominguez@buzon.test,Valeria,Domínguez Ramírez,(+34) 626 09 32 03,Pozuelo de Alarcón,2024-11-24T10:14:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100742,Lucialeon@buzon.test,Lucía,León,,Madrid,2026-02-23T18:49:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,opt_in
+WEB-100743,lucialeon@buzon.test ,Lucía,León,+34 676 320 172,Madrid,2026-02-23T19:17:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100744,lucialeon@buzon.test ,Lucía,León,676 320 172,Madrid,2026-06-26T13:09:00,FR-MST-01,Bruma corporal perfumada,31.80,
+WEB-100745,LUCIALEON@BUZON.TEST,Lucía,León,0034676320172,Madrid,2026-07-31T13:01:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100746,ruben.gutierrez77@buzon.test,Rubén,Gutiérrez,,Getafe,2025-11-10T13:44:00,HC-OIL-01,Aceite capilar de argán,22.00,opt_in
+WEB-100747,ruben.gutierrez77@buzon.test,Rubén,Gutiérrez,,Getafe,2026-03-01T11:36:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100748,beatriz.nunez63@mail.test,Beatriz,Núñez Santos,602-675-685,Madrid,2024-08-19T12:31:00,MK-PAL-01,Paleta de sombras nude,38.00,opt_in
+WEB-100749,BEATRIZ.NUNEZ63@MAIL.TEST,Beatriz,Núñez Santos,,Madrid,2024-10-05T19:01:00,FR-MST-01,Bruma corporal perfumada,13.52,
+WEB-100750,BEATRIZ.NUNEZ63@MAIL.TEST,Beatriz,Núñez Santos,0034602675685,Madrid,2024-12-05T19:25:00,SK-SER-01,Sérum vitamina C 30ml,33.15,
+WEB-100751,monica88@@example.com,Mónica,Delgado,(+34) 635 80 88 38,Getafe,2025-08-23T17:33:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,
+WEB-100752,leire.ortiz@mail.test ,Leire,Ortiz,,Madrid,2024-11-11T13:13:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100753,leire.ortiz@mail.test,Leire,Ortiz,+34 696 147 427,Madrid,2026-03-29T09:27:00,FR-EDP-01,Eau de parfum floral 50ml,108.80,
+WEB-100754,LEIRE.ORTIZ@MAIL.TEST,Leire,Ortiz,696147427,Madrid,2026-04-24T11:02:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100755,leire.ortiz@mail.test ,Leire,Ortiz,696147427,Madrid,2026-07-14T10:59:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100756,nereamoreno@buzon.test,Nerea,Moreno,640 948 020,Madrid,2024-03-11T09:23:00,SK-EYE-01,Contorno de ojos 15ml,55.00,opt_in
+WEB-100757,nereamoreno@buzon.test,Nerea,Moreno,+34 640 948 020,Madrid,2024-04-04T11:25:00,BC-SCR-01,Exfoliante corporal de azúcar,13.60,
+WEB-100758, nereamoreno@buzon.test,Nerea,Moreno,0034640948020,Madrid,2024-04-09T14:40:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100759,Noelia_cruz@correo.test,Noelia,Cruz,645195885,Madrid,2024-12-21T14:19:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100760,noelia_cruz@correo.test ,Noelia,Cruz,645-195-885,Madrid,2026-05-24T10:49:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100761,raul92@mail.test,Raúl,Rodríguez,,Pozuelo de Alarcón,2026-07-01T14:42:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100762,RAUL92@MAIL.TEST,Raúl,Rodríguez,,Pozuelo de Alarcón,2026-07-09T10:38:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100763,SARA91@EXAMPLE.COM,Sara,Domínguez Lozano,+34629137235,Madrid,2026-05-17T16:04:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,opt_in
+WEB-100764,SARA91@EXAMPLE.COM,Sara,Domínguez Lozano,629-137-235,Madrid,2026-09-06T14:29:00,SK-SER-01,Sérum vitamina C 30ml,78.00,
+WEB-100765,Lorena_torres@example.com,Lorena,Torres,,Madrid,2026-09-28T17:59:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,opt_in
+WEB-100766, lorena_torres@example.com,Lorena,Torres,,Madrid,2026-10-11T19:55:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100767,pruiz@buzon.test ,Pilar,Ruiz,655-482-480,Pozuelo de Alarcón,2026-04-16T17:11:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,opt_in
+WEB-100768,pruiz@buzon.test,Pilar,Ruiz,655482480,Pozuelo de Alarcón,2026-06-14T11:14:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100769,Paula.ortiz93@correo.test,Paula,Ortiz,,Pozuelo de Alarcón,2025-04-17T18:54:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100770,paula.ortiz93@correo.test ,Paula,Ortiz,+34601375854,Pozuelo de Alarcón,2025-06-04T18:58:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100771,lmunoz@mail.test,Lucía,Muñoz,,Madrid,2025-04-06T17:14:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,opt_in
+WEB-100772,lmunoz@mail.test ,Lucía,Muñoz,645-028-989,Madrid,2026-02-01T20:35:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100773,iruiz@mail.test,Inés,Ruiz Rubio,,Getafe,2026-07-24T15:02:00,MK-FDT-01,Base de maquillaje fluida,27.20,opt_in
+WEB-100774,iruiz@mail.test,Inés,Ruiz Rubio,,Getafe,2026-11-08T20:09:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100775,evagomez@buzon.test,Eva,Gómez,,Pozuelo de Alarcón,2025-10-31T12:30:00,HC-MSK-01,Mascarilla capilar nutritiva,14.88,opt_in
+WEB-100776,leire_sanchez@correo.test,Leire,Sánchez,683 671 698,Madrid,2025-02-27T10:32:00,MK-PAL-01,Paleta de sombras nude,38.00,opt_in
+WEB-100777,Leire_sanchez@correo.test,Leire,Sánchez,+34683671698,Madrid,2026-04-13T14:30:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100778,sara99@example.com,Sara,Santos,680-796-718,Leganés,2023-02-10T14:06:00,SK-EYE-01,Contorno de ojos 15ml,27.50,opt_in
+WEB-100779,sara99@example.com ,Sara,Santos,,Leganés,2023-06-25T20:16:00,SK-SER-02,"Sérum retinol 0,3% 30ml",84.00,
+WEB-100780,sara99@example,Sara,Santos,+34680796718,Leganés,2023-10-12T16:22:00,GF-SET-01,Set regalo rutina facial,50.15,
+WEB-100781,sara99@example.com ,Sara,Santos,680796718,Leganés,2023-12-09T14:04:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100782, begona82@correo.test,Begoña,Cruz,684-431-897,Madrid,2026-04-04T16:44:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100783,Begona82@correo.test,Begoña,Cruz,684 431 897,Madrid,2026-09-15T18:21:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100784,Sofia.molina38@example.com,Sofía,Molina,+34 680 007 786,Getafe,2025-12-23T14:55:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,opt_in
+WEB-100785,sofia.molina38@example.com,Sofía,Molina,,Getafe,2026-01-24T12:34:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100786,sofia.molina38@example.com,Sofía,Molina,680007786,Getafe,2026-12-08T10:26:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100787,celia87@mail.test,Celia,Calvo,+34608807490,Madrid,2026-06-25T19:25:00,FR-MST-01,Bruma corporal perfumada,13.52,opt_in
+WEB-100788,Celia87@mail.test,Celia,Calvo,+34608807490,Madrid,2026-10-07T10:48:00,BC-SCR-01,Exfoliante corporal de azúcar,16.00,
+WEB-100789,laura.molina@mail.test ,Laura,Molina,0034655398568,Alcobendas,2026-09-30T12:26:00,BC-HND-01,Crema de manos 75ml,7.22,opt_in
+WEB-100790,laura.molina@mail.test ,Laura,Molina,655 398 568,Alcobendas,2026-11-13T17:18:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100791, carmen.martinez@example.com,Carmen,Martínez,605 078 066,Pozuelo de Alarcón,2026-01-26T10:39:00,GF-SET-01,Set regalo rutina facial,59.00,opt_in
+WEB-100792,carmen.martinez@example.com,Carmen,Martínez,605-078-066,Pozuelo de Alarcón,2026-10-19T11:16:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100793,julia.ortiz@correo.test ,Julia,Ortiz,689305546,Getafe,2026-08-26T16:34:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100794,,Julia,Ortiz,+34 689 305 546,Getafe,2026-10-16T18:18:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100795,,Álvaro,Guerrero,0034640625336,Pozuelo de Alarcón,2023-10-29T18:05:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100796,Alvaro.guerrero@mail.test,Álvaro,Guerrero,+34 640 625 336,Pozuelo de Alarcón,2026-03-05T10:02:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100797,alvaro.guerrero@mail.test,Álvaro,Guerrero,0034640625336,Pozuelo de Alarcón,2026-05-10T20:17:00,FR-EDP-01,Eau de parfum floral 50ml,108.80,
+WEB-100798,JORGE.GARCIA53@CORREO.TEST,Jorge,García,(+34) 606 99 58 91,Madrid,2024-02-26T12:53:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,opt_in
+WEB-100799,,Jorge,García,606995891,Madrid,2024-02-28T19:23:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100800,jorge.garcia53@correo.test,Jorge,García,0034606995891,Madrid,2024-03-28T13:42:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100801,jorge.garcia53@correo.test,Jorge,García,+34606995891,Madrid,2024-09-28T17:38:00,MK-MSC-01,Máscara de pestañas volumen,18.90,
+WEB-100802,Lucia.cruz37@example.com,Lucía,Cruz Castillo,+34 603 432 003,Madrid,2025-08-23T15:05:00,MK-FDT-01,Base de maquillaje fluida,64.00,
+WEB-100803,lucia.cruz37@example.com,Lucía,Cruz Castillo,603-432-003,Madrid,2026-08-05T12:21:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100804,nuria71@correo.test,Nuria,Jiménez,+34 665 132 021,Madrid,2026-03-16T12:27:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100805,nuria71@correo.test,Nuria,Jiménez,(+34) 665 13 20 21,Madrid,2026-03-22T20:11:00,SK-SER-01,Sérum vitamina C 30ml,33.15,
+WEB-100806,nuria71@correo.test,Nuria,Jiménez,+34 665 132 021,Madrid,2026-04-02T15:28:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100807, begonasantos@example.com,Begoña,Santos García,(+34) 626 07 29 57,Alcobendas,2026-08-07T14:07:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100808,begonasantos@example.com,Begoña,Santos García,626-072-957,Alcobendas,2026-11-13T18:04:00,SK-SPF-01,Protector solar facial SPF50 50ml,21.16,
+WEB-100809,Raquel.molina63@buzon.test,Raquel,Molina,+34615251408,Madrid,2025-09-23T18:49:00,MK-PAL-01,Paleta de sombras nude,76.00,opt_in
+WEB-100810,raquel.molina63@buzon.test ,Raquel,Molina,615-251-408,Madrid,2025-12-11T18:43:00,HC-OIL-01,Aceite capilar de argán,18.70,
+WEB-100811, mariaalvarez@buzon.test,María,Álvarez Navarro,,Madrid,2023-09-16T20:14:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,opt_in
+WEB-100812,MARIAALVAREZ@BUZON.TEST,María,Álvarez Navarro,,Madrid,2023-10-10T18:39:00,FR-MST-01,Bruma corporal perfumada,13.52,
+WEB-100813,mariaalvarez@buzon.test ,María,Álvarez Navarro,,Madrid,2023-10-24T11:05:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100814, mariaalvarez@buzon.test,María,Álvarez Navarro,659513571,Madrid,2023-12-28T10:43:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100815,noelia.prieto@example.com,Noelia,Prieto,699 237 282,Madrid,2025-01-02T15:12:00,FR-MST-01,Bruma corporal perfumada,31.80,opt_in
+WEB-100816,,Noelia,Prieto,(+34) 699 23 72 82,Madrid,2026-07-04T16:18:00,SK-EYE-01,Contorno de ojos 15ml,27.50,
+WEB-100817,,Ainhoa,Suárez,660-423-455,Leganés,2023-12-26T19:38:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100818,ainhoa.suarez14@correo.test,Ainhoa,Suárez,660-423-455,Leganés,2026-01-18T14:47:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100819,Irene.alonso70@mail.test,Irene,Alonso Ortega,+34611339264,Leganés,2026-09-16T10:03:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100820,irene.alonso70@mail.test,Irene,Alonso Ortega,,Leganés,2026-12-09T16:20:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100821,nuria.torres19@example.com ,Nuria,Torres,688036213,Pozuelo de Alarcón,2026-07-13T13:10:00,MK-MSC-01,Máscara de pestañas volumen,18.90,opt_in
+WEB-100822,nuria.torres19@example.com ,Nuria,Torres,688036213,Pozuelo de Alarcón,2026-09-19T13:35:00,SK-EYE-01,Contorno de ojos 15ml,55.00,
+WEB-100823, nuria.torres19@example.com,Nuria,Torres,688036213,Pozuelo de Alarcón,2026-10-24T20:46:00,MK-FDT-01,Base de maquillaje fluida,32.00,
+WEB-100824,daniel_ramos@buzon.test ,Daniel,Ramos Blanco,0034645816203,Madrid,2024-12-13T20:49:00,GF-SET-01,Set regalo rutina facial,59.00,opt_in
+WEB-100825,DANIEL_RAMOS@BUZON.TEST,Daniel,Ramos Blanco,645 816 203,Madrid,2025-11-21T14:03:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100826,daniel_ramos@buzon.test ,Daniel,Ramos Blanco,,Madrid,2026-07-15T16:42:00,SK-SER-02,"Sérum retinol 0,3% 30ml",35.70,
+WEB-100827,silvia.pena34@buzon.test ,Silvia,Peña,+34 645 679 930,Leganés,2026-11-17T16:30:00,SK-SER-01,Sérum vitamina C 30ml,39.00,opt_in
+WEB-100828,julia.cano@example.com,Julia,Cano,611-750-466,Leganés,2026-09-05T15:26:00,MK-CON-01,Corrector alta cobertura,39.00,opt_in
+WEB-100829, julia.cano@example.com,Julia,Cano,611750466,Leganés,2026-11-08T09:16:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100830,LAURA.SANZ73@EXAMPLE.COM,Laura,Sanz,686-992-006,Getafe,2026-10-17T13:30:00,MK-LIP-02,Bálsamo labial con color,19.90,
+WEB-100831,jimenacastillo@buzon.test ,Jimena,Castillo Vázquez,,Leganés,2023-05-15T13:29:00,FR-EDT-01,Eau de toilette cítrica 100ml,40.80,
+WEB-100832,JIMENACASTILLO@BUZON.TEST,Jimena,Castillo Vázquez,0034677863153,Leganés,2023-06-15T17:10:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100833,noeliacabrera@example.com,Noelia,Cabrera Cruz,+34663109088,Getafe,2025-07-01T15:11:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,opt_in
+WEB-100834,cristina85@correo.test,Cristina,Martínez,+34 659 222 992,Madrid,2023-12-10T12:07:00,SK-SER-02,"Sérum retinol 0,3% 30ml",42.00,opt_in
+WEB-100835,CRISTINA85@CORREO.TEST,Cristina,Martínez,(+34) 659 22 29 92,Madrid,2024-10-10T12:18:00,HC-OIL-01,Aceite capilar de argán,18.70,
+WEB-100836,cristina85@correo.test,Cristina,Martínez,0034659222992,Madrid,2025-07-19T10:06:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100837,RUBEN85@CORREO.TEST,Rubén,Gallego,(+34) 691 75 42 39,Pozuelo de Alarcón,2024-11-23T20:04:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,opt_in
+WEB-100838,Ruben85@correo.test,Rubén,Gallego,,Pozuelo de Alarcón,2025-02-26T12:04:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100839,RUBEN85@CORREO.TEST,Rubén,Gallego,(+34) 691 75 42 39,Pozuelo de Alarcón,2025-04-01T18:41:00,BC-HND-01,Crema de manos 75ml,8.50,
+WEB-100840,ruben85@correo.test ,Rubén,Gallego,691-754-239,Pozuelo de Alarcón,2025-05-03T10:38:00,HC-MSK-01,Mascarilla capilar nutritiva,17.50,
+WEB-100841,olga79@example.com,Olga,Gutiérrez,(+34) 655 16 67 67,Getafe,2025-01-18T12:12:00,SK-SPF-01,Protector solar facial SPF50 50ml,49.80,opt_in
+WEB-100842,jorge93+glow@mail.test,Jorge,Sanz,,Madrid,2024-09-07T13:20:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100843,jorge93+glow@mail.test,Jorge,Sanz,0034644118799,Madrid,2024-11-24T14:37:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100844,jorge93+glow@mail.test,Jorge,Sanz,,Madrid,2024-12-05T16:56:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100845,jorge93+glow@mail.test,Jorge,Sanz,(+34) 644 11 87 99,Madrid,2025-01-22T11:28:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100846,olgablanco@mail.test ,Olga,Blanco,+34603197582,Madrid,2025-05-08T15:09:00,SK-EYE-01,Contorno de ojos 15ml,23.38,
+WEB-100847,olgablanco@mail.test,Olga,Blanco,(+34) 603 19 75 82,Madrid,2025-09-17T18:12:00,BC-HND-01,Crema de manos 75ml,7.22,
+WEB-100848,olgablanco@mail.test ,Olga,Blanco,(+34) 603 19 75 82,Madrid,2025-12-23T20:49:00,BC-LOT-01,Loción corporal hidratante 400ml,12.95,
+WEB-100849, olgablanco@mail.test,Olga,Blanco,0034603197582,Madrid,2026-06-09T15:49:00,BC-LOT-01,Loción corporal hidratante 400ml,25.90,
+WEB-100850,nmoreno@mail.test,Nerea,Moreno Núñez,+34667857217,Getafe,2025-04-07T19:43:00,SK-SER-02,"Sérum retinol 0,3% 30ml",35.70,
+WEB-100851,nmoreno@mail.test,Nerea,Moreno Núñez,+34667857217,Getafe,2025-04-26T18:12:00,SK-SER-01,Sérum vitamina C 30ml,39.00,
+WEB-100852,nmoreno@mail.test ,Nerea,Moreno Núñez,,Getafe,2025-08-15T17:12:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100853, nmoreno@mail.test,Nerea,Moreno Núñez,667857217,Getafe,2025-08-16T19:26:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100854,elena_medina@example.com,Elena,Medina,,Alcobendas,2024-08-03T15:56:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100855, elena_medina@example.com,Elena,Medina,,Alcobendas,2025-02-19T15:31:00,MK-MSC-01,Máscara de pestañas volumen,32.13,
+WEB-100856,cmedina@buzon.test,Celia,Medina,613-359-029,Madrid,2023-10-27T19:04:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,opt_in
+WEB-100857,hugo92+glow@buzon.test,Hugo,Romero Rubio,602389939,Madrid,2026-10-27T09:17:00,HC-SHP-01,Champú sin sulfatos 250ml,13.90,
+WEB-100858, valeria86@mail.test,Valeria,Garrido,,Madrid,2024-11-20T18:36:00,BC-LOT-01,Loción corporal hidratante 400ml,22.01,opt_in
+WEB-100859,VALERIA86@MAIL.TEST,Valeria,Garrido,672 155 130,Madrid,2025-09-26T11:53:00,SK-MOI-01,Crema hidratante ácido hialurónico 50ml,29.90,
+WEB-100860,pendiente,Inés,Sanz,,Alcobendas,2023-04-10T10:36:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100861,INES.SANZ@EXAMPLE.COM,Inés,Sanz,,Alcobendas,2023-04-16T20:35:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100862,INES.SANZ@EXAMPLE.COM,Inés,Sanz,,Alcobendas,2023-04-18T13:37:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100863,alvaro.martin@mail.test,Álvaro,Martín Martín,,Madrid,2026-07-31T13:27:00,BC-SCR-01,Exfoliante corporal de azúcar,32.00,opt_in
+WEB-100864,mperez@correo.test,Marta,Pérez,+34602320159,Getafe,2025-11-24T09:40:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,opt_in
+WEB-100865,mperez@correo.test,Marta,Pérez,,Getafe,2026-01-08T18:24:00,MK-LIP-01,Barra de labios mate,16.50,
+WEB-100866,mperez@correo.test,Marta,Pérez,602 320 159,Getafe,2026-09-07T10:01:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,
+WEB-100867,marcos.fernandez13@correo.test,Marcos,Fernández,,Pozuelo de Alarcón,2025-09-25T12:40:00,FR-EDT-01,Eau de toilette cítrica 100ml,48.00,
+WEB-100868,jimena_perez@buzon.test,Jimena,Pérez Rubio,+34644144136,Madrid,2023-12-09T15:51:00,GF-SET-01,Set regalo rutina facial,59.00,opt_in
+WEB-100869,jimena_perez@buzon.test,Jimena,Pérez Rubio,(+34) 644 14 41 36,Madrid,2024-01-06T13:45:00,MK-PAL-01,Paleta de sombras nude,38.00,
+WEB-100870,JIMENA_PEREZ@BUZON.TEST,Jimena,Pérez Rubio,,Madrid,2024-02-12T19:32:00,MK-LIP-02,Bálsamo labial con color,9.95,
+WEB-100871, irene.gutierrez@mail.test,Irene,Gutiérrez,633-553-377,Madrid,2026-07-18T13:49:00,MK-FDT-01,Base de maquillaje fluida,64.00,opt_in
+WEB-100872,irene.gutierrez@mail.test,Irene,Gutiérrez,,Madrid,2026-10-26T19:56:00,SK-SPF-01,Protector solar facial SPF50 50ml,24.90,
+WEB-100873,irene.gutierrez@mail.test,Irene,Gutiérrez,633-553-377,Madrid,2026-11-11T17:06:00,MK-CON-01,Corrector alta cobertura,19.50,
+WEB-100874,aitana70@correo.test,Aitana,Guerrero,642083241,Leganés,2024-05-01T18:00:00,HC-SHP-01,Champú sin sulfatos 250ml,27.80,
+WEB-100875,aitana70@correo.test,Aitana,Guerrero,+34 642 083 241,Leganés,2025-10-26T13:58:00,SK-CLN-01,Gel limpiador suave 200ml,29.90,
+WEB-100876,jorgerubio@mail.test,Jorge,Rubio,(+34) 611 54 45 85,Madrid,2023-08-26T16:47:00,SK-SER-01,Sérum vitamina C 30ml,78.00,opt_in
+WEB-100877, jorgerubio@mail.test,Jorge,Rubio,,Madrid,2026-06-27T13:54:00,HC-OIL-01,Aceite capilar de argán,22.00,
+WEB-100878,lauraibanez@mail.test,Laura,Ibáñez,(+34) 664 56 94 56,Madrid,2025-02-05T09:12:00,MK-LIP-02,Bálsamo labial con color,9.95,opt_in
+WEB-100879,Pilar_cano@mail.test,Pilar,Cano,+34 608 400 093,Madrid,2024-07-18T14:25:00,MK-PAL-01,Paleta de sombras nude,38.00,opt_in
+WEB-100880,albalopez@mail.test,Alba,López,651102153,Madrid,2026-08-03T12:33:00,MK-CON-01,Corrector alta cobertura,19.50,opt_in
+WEB-100690, irene95@buzon.test,Irene,Álvarez Calvo,658 811 572,Madrid,2026-11-15T12:13:00,FR-MST-01,Bruma corporal perfumada,31.80,
+WEB-100808,begonasantos@example.com,Begoña,Santos García,626-072-957,Alcobendas,2026-11-13T18:04:00,SK-SPF-01,Protector solar facial SPF50 50ml,21.16,
+WEB-100733,salvarez@buzon.test ,Sara,Álvarez Muñoz,614120567,Leganés,2024-06-18T12:39:00,FR-EDP-01,Eau de parfum floral 50ml,64.00,
+WEB-100431,lauracalvo@buzon.test,Laura,Calvo,632-057-724,Valladolid,2023-08-29T09:48:00,HC-MSK-01,Mascarilla capilar nutritiva,35.00,opt_in
+WEB-100667, aitana.calvo@example.com,Aitana,Calvo,698-625-227,Murcia,2026-11-18T13:42:00,FR-MST-01,Bruma corporal perfumada,15.90,
+WEB-100765,Lorena_torres@example.com,Lorena,Torres,,Madrid,2026-09-28T17:59:00,SK-CLN-01,Gel limpiador suave 200ml,14.95,opt_in
