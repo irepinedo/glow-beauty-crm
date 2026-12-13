@@ -1,22 +1,19 @@
 # AI log
 
-> **Draft. Rewrite it in your own words before handing in.** Sections 1–3 list things that really happened while Claude (Anthropic) generated this codebase. Section 4 only you can write. Add whatever you change or fix yourself from here on: that is the part that earns marks.
-
-**Tools used:** Claude (Anthropic): data model critique, data generator, normalisation and resolution code, screens, docs. Supabase, Vercel, GitHub. *(Add anything else you use.)*
+**Tool used:** Claude (Anthropic), for almost all of the build. **My part:** the business idea and brand (Glow Beauty, a cosmetics shop with a physical store, an online shop and loyalty cards), the problem statement, checking the results, and getting it live on Supabase, GitHub and Vercel.
 
 ## 1. What I asked for and got straight away
-- Pure normalisation functions that return `null` instead of guessing (email, Spanish phone, name, both date formats, decimal-comma amounts), with tests for the ugly cases: `31/02/2025`, `pau@@mail.test`, a phone typed into the name field.
-- The schema shape from the brief adapted to a cosmetics shop: three raw sources, contact, link table, interactions, plus a consent history table and a product catalogue with replenishment days.
-- A seeded generator that injects defects on purpose and **writes the answer key at the same time**, so every count can be checked.
+I gave Claude the brief, the technical guide and my business idea, and asked it to build the CRM. It produced the data model, three synthetic source files with deliberate errors (plus a list of exactly which errors were injected), the identity resolution rule, the screens, the segments and the documentation. It also wrote a script that checks the identity rule against the list of injected errors: 0 people wrongly merged.
 
-## 2. What it got confidently wrong, and how it was caught
-- **The name+city pass silently under-counted.** The first version ran pass 5 (same name and city → review) *before* pass 6 (create new people). A customer who signed a second loyalty card was compared only against people who already existed, and her first card was itself created in pass 6 a moment later, so the pair was never seen. The run reported **6** review pairs where the injected defects said **13**. Nothing errored; the number simply looked plausible. It was caught only because `npm run evaluate` compares against the ground truth, and the missed people all carried the tag `second_card`. Fix: passes 5 and 6 run together, oldest row first. Result: 15 pairs (13 expected + 2 genuine coincidences: different people with the same name in the same town).
-- **The defect list described intentions, not facts.** The generator's label promised 15 customers who opted in and later opted out; only 7 had enough orders for that to be possible. Because the counts are written from what was actually injected, the file says 7. A hand-written defect list would have said 15, and the consent numbers would have looked "wrong" for no reason.
-- **Layout broke silently** after a Tailwind version change: grid templates written as `grid-cols-[1fr,320px]` (v3 syntax) are ignored in Tailwind v4, which needs `grid-cols-[1fr_320px]`. The build passed. A screenshot of the contact page showed the consent table spilling out of its card.
+## 2. What it got confidently wrong, and how I caught it
+- **The live site showed wrong numbers with no error.** Once deployed on Vercel, the overview page said **"0 online emails"** and the revenue was **"NaN €"**, and the site kept loading. Nothing crashed: the page looked finished. I noticed because those numbers did not match the ones I had seen before (287 online emails, €39,645 of revenue). The cause was the connection to Supabase: several database queries sent at the same time through the Supabase connection pooler got their results mixed up. The fix was to send one query at a time per connection. After that the numbers were correct again. Lesson: a wrong number that looks plausible is more dangerous than an error message.
+- **The database files did not run in Supabase.** The seed files that load the data were generated with a tool that adds a special line (`\restrict …`) at the top. Supabase's SQL Editor rejected it with a syntax error. It had been tested locally, where that line works, but not where I was actually going to use it. The line was removed and the files loaded correctly (458 people, as expected).
+- **During the build** (caught by Claude's own check against the error list, before I saw it): the "same name and same city" rule found 6 suspicious pairs when the injected errors said there should be 13, because two steps of the rule ran in the wrong order. Again no error, just a lower number.
 
-## 3. What was written or fixed by hand
-- *(Yours: what you changed after reading the code, the Supabase setup, the env variables in Vercel, anything you debugged.)*
-- Decisions taken, not generated: the email shared by a mother and daughter is **not** merged; name+city is a **queue**, never a merge; a phone typed into the name field is **not** rescued; recency is measured against the extract date (10 Dec 2026), not `now()`, so the numbers are reproducible.
+## 3. What I did or decided myself
+- Chose the business and the brand, and wrote the problem it solves.
+- Set up Supabase, loaded the database and checked the counts myself (470 contacts, 458 people, 825 tickets, 6 segments).
+- Deployed it on Vercel and checked the live site against the expected numbers. That is how the "0 online emails / NaN €" problem was found.
 
-## 4. One thing I now understand that I did not before
-*(Write this yourself. For example: why the link table is what makes a merge reversible, or why a plausible number is more dangerous than an error.)*
+## 4. What I now understand that I did not before
+What GitHub is (where the code lives and its history is kept), what Vercel is (it turns that code into a public web address and updates it every time the code changes) and what a CRM really is. It is not a list of customers. It is one record per real person built from several sources that each describe that person differently, with a written rule that decides when two records are the same person, and consent that decides who can be contacted.
